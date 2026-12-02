@@ -130,9 +130,18 @@ Note: Je fais ça dans un pot à fermentation (crock en terre cuite) de 5L. Si j
    soleil. Laisser fermenter pendant trois semaines à un mois ou même deux mois
    selon la température (plus c'est frais, plus la fermentation est lente -- ce
    qui peut donner des résultats excellents pour la choucroute).
-9. Pour ralentir la fermentation une fois la période terminée, garder au frigo.
-   La choucroute peut être conservée jusqu'à environs 6 mois (ou plus!) dans le
-   frigo.
+9. Transférer la choucroute dans des plus petits pots pour l'entreposage et/ou
+   donner. On peut appuyer sur le choux pour qu'il soit plus compact dans les
+   pots, mais c'est mieux de remplir tous les pots sans compacter en premier
+   pour distribuer plus égal. Découper les feuilles, qui servaient à retenir les
+   morceaux sous le niveau de l'air pendant la fermentation, en morceaux un tout
+   petit peu plus larges que le goulot de et couvrir le choux le mieux possible
+   dans les petits pots. Recouvrir de liquide de fermentation jusqu'à environs
+   1cm du haut du pot.
+10. Pour ralentir la fermentation une fois la période terminée, garder au frigo.
+    La choucroute peut être conservée jusqu'à environs 6 mois (ou plus!) dans le
+    frigo. Comme la fermentation continue au frigo, le choux deviendra de plus en
+    plus acide avec le temps.
 
 ## Trucs pour râper avec la mandoline
 
