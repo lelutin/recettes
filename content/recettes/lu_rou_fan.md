@@ -50,7 +50,8 @@ Préparation:
    viande. Laisser fondre le gras.
 2. (Optionnel) frire les échalottes: placer les tranches d'échalottes dans une
    petite casserole ou poêle et les submerger d'huil. Chauffer à feu moyen
-   jusqu'à ce que les échalottes deviennent dorées.
+   jusqu'à ce que les échalottes deviennent dorées. Placer sur du papier
+   absorbant pour retirer le surplus d'huile.
    * On peut également ajouter les échalotes dans le gras de porc qui fond dans
      la casserole et les faire frire là dedans.
 3. Quand une portion de gras de la viande a fondu et que le dessous commence à
