@@ -28,7 +28,7 @@ Bouillon:
 
 Arômes et épices:
 
-* 3 échalottes françaises, tranchées mince et frites
+* 3 échalotes françaises, tranchées mince et frites
 * dans un petit bol:
   * 6 tranches de 2mm de gingembre
   * 3 gousses d'ail, hachées
@@ -40,7 +40,7 @@ Arômes et épices:
 * (optionnel) oignons verts pour décoration
 
 Servir sur bol de riz légèrement aromatisé avec un légume vert blanchi comme
-gai lan ou bok choi et un ou deux oeufs durs.
+gai lan ou bok choy et un ou deux oeufs durs.
 
 ## Instructions
 
@@ -48,14 +48,14 @@ Préparation:
 
 1. Chauffer une cocotte ou une grande casserole à feu moyen et ajouter la
    viande. Laisser fondre le gras.
-2. (Optionnel) frire les échalottes: placer les tranches d'échalottes dans une
-   petite casserole ou poêle et les submerger d'huil. Chauffer à feu moyen
-   jusqu'à ce que les échalottes deviennent dorées. Placer sur du papier
+2. (Optionnel) frire les échalotes: placer les tranches d'échalotes dans une
+   petite casserole ou poêle et les submerger d'huile. Chauffer à feu moyen
+   jusqu'à ce que les échalotes deviennent dorées. Placer sur du papier
    absorbant pour retirer le surplus d'huile.
    * On peut également ajouter les échalotes dans le gras de porc qui fond dans
      la casserole et les faire frire là dedans.
 3. Quand une portion de gras de la viande a fondu et que le dessous commence à
-   brunir, ajouter l'ail, le gingembre, la feuille de laurer, la cannelle,
+   brunir, ajouter l'ail, le gingembre, la feuille de laurier, la cannelle,
    l'anis étoilée, le mélange 5 épices et le poivre noir. Mélanger pour tout
    bien couvrir de gras et laisser revenir une minute.
 4. Verser le vin shaoxing dans le fond de la casserole et déglacer. Ajouter la
@@ -68,7 +68,7 @@ Préparation:
    retirer le couvercle pour que la sauce s'évapore plus vite. Si la sauce
    devient trop sèche trop vite, on peut ajouter un petit peu d'eau bouillante.
 6. Pendant la cuisson de la viande, préparer les accompagnements: du riz, du bok
-   choy ou gao lan et des oeufs durs. Si désiré, vous pouvez également écailler
+   choy ou gai lan et des oeufs durs. Si désiré, vous pouvez également écailler
    les oeufs et les ajouter au bouillon durant les 5 dernières minutes de
    cuisson pour qu'ils absorbent un peu de la sauce.
 7. Retirer la feuille de laurier et les épices entières. Servir sur du riz avec
