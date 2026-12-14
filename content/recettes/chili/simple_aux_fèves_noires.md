@@ -12,6 +12,8 @@ tags:
 
 ## Ingrédients
 
+Donne 6 à 8 portions
+
 * dans un petit bol
   * 1 c. Table graines de moutarde
   * 2 c. thé graines de cumin
@@ -24,7 +26,7 @@ tags:
   * 2 c. Table piment chipotle (environs 2 piments), émincés
 * dans un petit bol
   * 1 c. Table de pâte de tomates
-  * 3 c. Table poudre de chili
+  * 2 c. Table poudre de chili
 * dans un grand bol
   * 2.5 tasses bouillon de légumes
   * 2.5 tasses eau
@@ -36,7 +38,7 @@ tags:
   * 1 boîte (800 ml) tomates concassées
   * 2 poivrons rouges, coupés en carrés d'1.25 cm
   * 2 c. Table flocons de piment
-  * 2 c. Table poudre de chili
+  * 1 c. Table poudre de chili
   * 1 c. Table sel
 * 0.5 tasse coriandre fraîche, hachée mince
 * sel et poivre
