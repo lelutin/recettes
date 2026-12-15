@@ -35,7 +35,7 @@ Donne TODO
 * 1 poignée ciboulette
 
 Note: Ne pas oublier de préparer aussi les sauces pour accompagner les rouleaux
-(voir sous [[sauces/trempettes_pour_rouleaux_de_printems_vietnamiens.md]])
+(voir [les détails](sauces/trempettes_pour_rouleaux_de_printemps_vietnamiens))
 
 ## Instructions
 
