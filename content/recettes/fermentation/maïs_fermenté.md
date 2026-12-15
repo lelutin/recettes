@@ -13,18 +13,20 @@ tags:
 
 ## Ingrédients
 
-Donne TODO
+Donne 5L
 
-* 24 épis de maïs sucré, grains détachés
-* (optionnel) 1 à 5 piment cayenne vert ou autres piments forts, tranché très
+* 2.25L de saumure 4%
+  * donc 90g de sel
+* 24 épis de maïs sucré, épluchés et grains détachés
+  * Si disponible, conserver quelques feuilles sans cheveux des épis, pour
+    couvrir les grains sous le poids dans le pot de fermentation. Ça permet
+    d'éviter que les grains ne flottent à la surface. Il est préférable de ne
+    pas utiliser les feuilles extérieures des épis puisqu'elles pourraient avoir
+    été aspergées d'insecticide.
+* (optionnel) 1 à 5 piments de cayenne vert ou autres piments forts, tranché très
   finement
-
-Saumure, dans un bol:
-
-* (optionnel) 2 c. Table épices à fermentation (moutarde, graines de coriandre,
-  poivre noir, etc.)
-* 5 c. Table sel cachère
-* 2.25L eau
+* (optionnel) 2 c. Table mélange d'épices à fermentation (moutarde, graines de
+  coriandre, poivre noir, etc.)
 
 ## Notes
 
