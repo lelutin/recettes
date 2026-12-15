@@ -38,8 +38,9 @@ Aux champignons:
 * 450g champignons frais, coupés en bâtonnets d'un demi centimètre
   * cremini ou shiitake ou huitre pleurote, ou une combinaison
   * pour les shiitake, retirer les queues qui sont dures comme du bois
-    * si c'est des shiitake secs, il faut les réhydrater avant de les préparer.
-      Voir [[techniques de base/champignons shiitake séchés]]
+    * si c'est des shiitake secs, il faut
+      [les réhydrater][../techniques de base/champignons shiitake séchés] avant
+      de les préparer.
 * quelques branches de thym (ou romarin), feuilles retirées des branches et
   hachées finement.
 
