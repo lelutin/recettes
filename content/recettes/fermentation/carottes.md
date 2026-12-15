@@ -30,7 +30,7 @@ Dans un crock de 5L
 
 ## Instructions
 
-Voir [légumes_lacto_fermentés][légumes_lacto_fermentés] pour la procédure.
+Voir [légumes_lacto_fermentés](légumes_lacto_fermentés) pour la procédure.
 
 Temps de fermentation: 2 semaines.
 

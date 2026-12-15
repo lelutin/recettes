@@ -22,6 +22,14 @@ plus mais à ce moment là il faut ajuster la quantité de saumure en conséquen
 
 * Une fois la fermentation terminée, si l'acidifaction est bien complétée, les
   légumes peuvent être conservés au frigo pendant plusieurs mois.
+* La fermentation devrait être faite dans un récipient qui peut soutenir le
+  contenu qui devient acide et aillant une surface assez lisse pour qu'il n'y
+  ait pas de bactérie qui s'installe dans la paroi. Donc généralement les
+  contenants sont en vitre, en plastique "food safe" ou en terre cuite émaillée.
+  Les contenants en bois, en acier galvanisé ou en aluminium ne sont pas de
+  bonnes options.
+* Généralement, le contenu devrait être sous 24°C pour que la fermentation soit
+  sécuritaire.
 
 ## Instructions
 
