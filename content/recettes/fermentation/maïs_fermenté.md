@@ -35,7 +35,7 @@ Donne 5L
 
 ## Instructions
 
-Voir [légumes_lacto_fermentés](légumes_lacto_fermentés) pour la procédure.
+Voir [légumes lacto fermentés]({{< ref "légumes_lacto_fermentés.md" >}}) pour la procédure.
 
 Temps de fermentation: de 5 jours à 2 semaines, selon la vitesse de fermentation.
 

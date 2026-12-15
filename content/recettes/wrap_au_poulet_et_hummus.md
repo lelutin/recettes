@@ -70,6 +70,5 @@ Préparation:
 * <https://www.youtube.com/watch?v=J6HtWGk8xbo>
 * versions écrites
   * chipotle <https://www.cookwell.com/recipe/loaded-chipotle-chicken-snack-wrap>
-    * voir [[wrap_au_poulet_chipotle.md]]
+    * voir [wrap au poulet chipotle]({{< ref "wrap_au_poulet_chipotle.md" >}})
   * hummus <https://www.cookwell.com/recipe/chicken-hummus-wrap>
-

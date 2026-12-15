@@ -69,5 +69,4 @@ Pour réchauffer les wraps:
 * versions écrites
   * chipotle <https://www.cookwell.com/recipe/loaded-chipotle-chicken-snack-wrap>
   * hummus <https://www.cookwell.com/recipe/chicken-hummus-wrap>
-    * voir: [[wrap_au_poulet_et_hummus.md]]
-
+    * voir: [wrap au poulet et hummus]({{< ref "wrap_au_poulet_et_hummus.md" >}})

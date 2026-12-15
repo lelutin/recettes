@@ -75,4 +75,4 @@ Préparation:
 * <https://www.youtube.com/watch?v=lmRWowvBxYc>
 * Pour l'épice issou, voir: <https://www.youtube.com/watch?v=ZlqtSan2MXA>
   * moitié paprika, moitié flocons de piments
-* Pour le roux, voir: [la technique](techniques_de_base/roux)
+* Pour le roux, voir: [la technique]({{< ref "roux.md" >}})

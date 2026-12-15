@@ -39,7 +39,7 @@ Donne 2L
 
 ## Instructions
 
-Voir [légumes_lacto_fermentés](légumes_lacto_fermentés) pour la procédure.
+Voir [légumes lacto fermentés]({{< ref "légumes_lacto_fermentés.md" >}}) pour la procédure.
 
 Temps de fermentation: 1 à 2 semaines
 

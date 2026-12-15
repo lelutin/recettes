@@ -24,8 +24,8 @@ Donne 4 portions
 * 4 épis de bébé maïs, coupés en petites bouchées
   * ou 6 s'ils sont petits, comme ceux en boîte
   * ou grains de deux maïs sucrés (environs 3 tasses)
-* 2 tasses [lait de maïs sucré](composantes/lait_de_maïs_sucré)
-* 2 tasses [lait de graines de tournesol](composantes/lait_de_grain)
+* 2 tasses [lait de maïs sucré]({{< ref "lait_de_maïs_sucré.md" >}})
+* 2 tasses [lait de graines de tournesol]({{< ref "lait_de_grain.md" >}})
 * 2 tasses feuilles de pissenlit ou amarante, hachées grossièrement
   * pour la décoration
 * 0.25 tasse graines de tournesol, grillées et grossièrement hachées

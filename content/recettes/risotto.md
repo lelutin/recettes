@@ -39,7 +39,7 @@ Aux champignons:
   * cremini ou shiitake ou huitre pleurote, ou une combinaison
   * pour les shiitake, retirer les queues qui sont dures comme du bois
     * si c'est des shiitake secs, il faut
-      les réhydrater ([voir](../techniques_de_base/champignons_shiitake_séchés)) avant
+      les réhydrater ([voir]({{< ref "champignons_shiitake_séchés.md" >}})) avant
       de les préparer.
 * quelques branches de thym (ou romarin), feuilles retirées des branches et
   hachées finement.
