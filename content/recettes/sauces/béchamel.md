@@ -15,42 +15,101 @@ tags:
 
 ## Ingrédients
 
-Donne 4 tasses de béchamel
+Donne 500ml de sauce
 
-* 4.5 tasses lait
-* roux pour 4 tasses (beurre, farine)
-* (optionnel) 1 oignon, entier, piqué avec un clou de girofle
-* (optionnel) 1 feuille de laurier
+* 500ml lait, froid
+* 50g (3.5 c. Table) beurre
+* 50g farine
 * sel et poivre
-* noix de muscade
+* (optionnel) noix de muscade
+* (optionnel) une feuille de laurier et une branche de thym
 
 ## Notes
 
-* le lait s'évaporera durant la cuisson et le résultat devrait être environs 4
-  tasses de sauce.
-* Si vous ratez votre coup et que la béchamel a des mottons de farine dedans,
-  c'est possible de corriger le tir à l'aide d'un fouet mécanique vertical
-  * Cette situation là arrive généralement si on n'a pas bien mélangé le roux
-    avec un peu de lait pour obtenir un mélange homogène avant de l'incorporer
-    au reste du mélange.
+Les deux trucs possibles pour réussir la sauce c'est soit:
+
+* roux chaud et cuit, tout le lait froid d'un coup
+* roux tiédi (donc refroidi après cuisson) dans du lait chaud. Attention avec
+  cette technique le lait se met à épaissir tout de suite donc il faut agir
+  vite. On peut par exemple infuser des herbes dans le lait et assaisonner le
+  lait chaud avant de le verser sur le roux.
+
+Dans tous les cas on veut verser le lait sur le roux et non pas l'inverse. Aussi
+il faut fouetter vigoureusement et continuellement pendant la cuisson et éviter
+de laisser le lait bouillir une fois le roux incorporé.
+
+Ajustements:
+
+* On peut jouer sur la quantité de roux pour modifier l'épaisseur de la sauce.
+  On doit toujours utiliser la même quantité de beurre et de farine:
+  * Pour une sauce plus fluide, utiliser 40g chaque
+    * C'est bien pour une lasagne, canellonis, les oeufs sauce moutarde et la
+      plupart des gratins de légumes
+    * Une sauce fluide adhère à une cuiller qu'on trempe dans la sauce mais on
+      peut toujours voir la cuiller à travers la sauce qui reste collée à la
+      cuiller.
+  * La version ici avec 50g donne une sauce nappante
+    * parfaite pour les endives au jambon, les croque-monsieur
+    * la sauce nappante reste plutôt fluide mais donne plus d'épaisseur
+      lorsqu'elle adhère à une cuiller et on ne voit plus trop bien à travers la
+      sauce qui reste en adhésion sur la cuiller.
+  * Pour une sauce plus épaisse, utiliser 60g chaque
+    * Utilisé pour les soufflés, les croquettes
+    * La sauce épaisse est plus visqueuse mais coule quand même bien.
+* Si la sauce est trop épaisse, on peut ajouter un peu de lait *chaud*, environs
+  une cuiller à table à la fois, en continuant de fouetter, jusqu'à ce que la
+  sauce ait la consistance désirée.
+* Si la sauce est trop liquide, on peut laisser cuire à feu doux un peu plus
+  longtemps en continuant de fouetter. En s'évaporant la sauce augmentera en
+  épaisseur.
+  * Si le lait ne semble vraiment pas vouloir épaissir on peut ajouter une
+    noisette (0.5 c. Table de beurre et 0.5 c. Table de farine) de beurre manié
+    et mélanger à la cuiller jusqu'à ce que la sauce épaississe.
+* Si vous ratez votre coup et que la béchamel a des grumeaux de farine dedans,
+  c'est possible de corriger le tir après la cuisson hors du feu à l'aide d'un
+  fouet mécanique vertical
+  * Cette situation là arrive généralement si on n'a pas bien fouetté le roux
+    dans le liquide ou bien si la température du lait n'était pas correcte quand
+    on l'a ajouté au roux.
+
+On peut également assaisonner plutôt après la cuisson, hors du feu. Ça permet
+d'ajuster le goût de manière plus progressive.
+
+A partir de la béchamel on peut former de nombreuses variantes. Quelques
+  exemples:
+
+* sauce Mornay: hors feu juste après la cuisson ajouter 100g de gruyère râpé
+  et un jaune d'oeuf et mélanger.
+* sauce crème: incorporer 2 c. Table de crème à cuisson en fin de cuisson.
+  Utilisé pour les poissons et les oeufs durs.
+* sauce soubise: faire fondre un oignon émincé dans le beurre avant d'ajouter
+  la farine. Très bon pour les viandes blanches.
 
 ## Instructions
 
 Préparation:
 
-1. Ajouter le lait dans une casserole à fond épais
-2. (optionnel) ajouter l'oignon entier et la feuille de laurier au lait
-3. Amener doucement à ébullition. Si vous utilisez les ingrédients additionnels
-   pour le goût, laisser mijoter doucement pendant 15 minutes tout en
-   mélangeant constamment. Retirer les aromates.
-4. Mélanger quelques cuillers de lait chaud au roux pour l'incorporer au lait.
-5. Ajouter le roux au lait puis mélanger continuellement jusqu'à ce que le lait
-   épaississe. Retirer du feu dès que le lait a la consistance recherchée.
-   Normalement pour une béchamel, on cherche à obtenir un peu d'épaisseur mais
-   en conservant un petit peu une allure de liquide (e.g. une allure un peu
-   crémeuse)
-6. Assaisonner avec sel et poivre au goût et un peu de noix de muscade râpée.
+1. Dans une petite casserole chauffer le beurre à feu doux pour le faire fondre.
+   * on ne veut pas que le beurre cuise
+2. Une fois le beurre fondu, ajouter la farine et mélanger avec un fouet jusqu'à
+   ce que toute la farine soit imbibée de gras. Continuer de faire cuire la
+   farine en mélangeant continuellement pendant 2 à 4 minutes.
+3. Verser tout le lait froid dans la casserole. Assaisonner avec sel, poivre et
+   muscade. Fouetter énergiquement pour dissoudre le roux dans le lait et
+   défaire les grumeaux.
+   * On peut également incorporer le lait froid en deux ou trois fois en
+     mélangeant pour s'assurer que le roux s'intègre bien au liquide. Mais ça ne
+     devrait pas être nécessaire.
+4. Passer à feu vif et fouetter continuellement jusqu'à ce que le lait commence
+   à épaissir mais un tout petit peu avant l'épaisseur désirée, environs 5
+   minutes. Retirer du feu et continuer de mélanger hors du feu de 30 secondes à
+   1 minute. La sauce devrait maintenant avoir la bonne consistance.
+   * C'est mieux de viser d'arrêter moins visqueux que nécessaire. Si jamais ça
+     n'est pas assez épais, on peut remettre sur le feu et continuer la cuisson
+     en fouettant.
 
 ## Références
 
+* chef français: <https://www.youtube.com/watch?v=LLCxfRpMIUI>
+* <https://grands-meres.net/sauce-bechamel-facile/>
 * <https://justhungry.com/2006/01/perfect_roux_an.html>
