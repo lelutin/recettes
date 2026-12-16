@@ -1,5 +1,5 @@
 ---
-title: 'Nouilles à l'ail style San Francisco
+title: "Nouilles à l'ail style San Francisco"
 summary: "Mélange de cultures vietnamiennes et italiennes comme à San Francisco"
 tags:
  - plat_principal
