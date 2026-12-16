@@ -1,5 +1,5 @@
 ---
-title: 'Nom de la recette'
+title: "Nom de la recette"
 summary: "courte phrase qui décrit le plat"
 tags:
  - plat_{principal,accompagnement,entrée,dessert}
