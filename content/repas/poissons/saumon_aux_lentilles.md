@@ -1,6 +1,6 @@
 ---
 title: "Saumon aux lentilles"
-summary: "Du saumon à la peau croustillante déposé sur un lit de lentilles au mirepoix"
+summary: "Du saumon à la peau croustillante déposé sur un lit de lentilles au mirepoix. 'Saumon aux lentilles -- sounds fancy, doesn't it?'"
 tags:
  - plat::principal
  - protéine::poisson
