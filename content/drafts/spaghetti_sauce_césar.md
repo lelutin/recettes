@@ -1,7 +1,7 @@
 ---
 title: "Spaghetti sauce César"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
  - anchois
 ---

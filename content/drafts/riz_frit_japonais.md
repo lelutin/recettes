@@ -1,9 +1,9 @@
 ---
 title: "Riz frit japonais"
 tags:
- - plat_principal
- - protéine_viande
- - provenance_japon
+ - plat::principal
+ - protéine::viande
+ - provenance::japon
 ---
 ## Ingrédients
 

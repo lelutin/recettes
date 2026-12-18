@@ -2,7 +2,7 @@
 title: "맛김치 (Kimchi express)"
 tags:
  - ingrédient_intermédiaire
- - protéine_poisson
+ - protéine::poisson
 ---
 
 ## Ingrédients

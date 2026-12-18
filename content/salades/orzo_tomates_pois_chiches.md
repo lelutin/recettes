@@ -2,9 +2,9 @@
 title: "Salade d'orzo, tomates et pois chiches"
 summary: "Salade froide et soutenue qui se prête bien aux pique-niques"
 tags:
- - plat_principal
- - plat_accompagnement
- - protéine_légumineuse
+ - plat::principal
+ - plat::accompagnement
+ - protéine::légumineuse
  - vegan
 ---
 

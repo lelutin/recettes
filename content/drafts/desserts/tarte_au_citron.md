@@ -1,8 +1,8 @@
 ---
 title: "Tarte au citron meringuée"
 tags:
- - plat_dessert
- - provenance_france
+ - plat::dessert
+ - provenance::france
 ---
 
 ## Ingrédients

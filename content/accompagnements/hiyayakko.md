@@ -2,10 +2,10 @@
 title: "冷奴 (ひややっこ - hiyayakko)"
 summary: "Tofu soyeux frais avec décorations"
 tags:
- - plat_accompagnement
- - plat_entrée
- - protéine_soya
- - provenance_japon
+ - plat::accompagnement
+ - plat::entrée
+ - protéine::soya
+ - provenance::japon
  - vegan
 ---
 

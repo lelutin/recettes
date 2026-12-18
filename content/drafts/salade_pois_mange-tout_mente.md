@@ -1,7 +1,7 @@
 ---
 title: "Salade de pois mange-tout à la mange"
 tags:
- - plat_entrée
+ - plat::entrée
  - vegan
 ---
 

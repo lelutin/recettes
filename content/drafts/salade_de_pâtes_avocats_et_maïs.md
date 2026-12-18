@@ -1,7 +1,7 @@
 ---
 title: "Salade de pâtes à l'avocat et au maïs"
 tags:
- - plat_entrée
+ - plat::entrée
  - vegan
 ---
 

@@ -3,7 +3,7 @@ title: "Pilons de poulet cuit au four"
 summary: "Comment cuire des pilons de poulet au four"
 tags:
  - ingrédient_intermédiaire
- - protéine_viande
+ - protéine::viande
 ---
 
 ## Ingrédients

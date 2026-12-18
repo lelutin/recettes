@@ -2,8 +2,8 @@
 title: "Tarte d'Aunt Jule"
 summary: "Tarte similaire à une tarte au sucre mais avec un étage de noix et dates sous la crème et de la crème fouettée au bourbon"
 tags:
- - plat_dessert
- - provenance_états-unis
+ - plat::dessert
+ - provenance::états-unis
 ---
 
 ## Ingrédients

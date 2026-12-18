@@ -1,7 +1,7 @@
 ---
 title: "Crêpe aux oignons verts"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - chine
 ---
 

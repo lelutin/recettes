@@ -2,9 +2,9 @@
 title: "Cari aux crevettes du sud des Etats-Unis"
 summary: "Un plat simple et rapide"
 tags:
- - plat_principal
- - protéine_poisson
- - provenance_états-unis
+ - plat::principal
+ - protéine::poisson
+ - provenance::états-unis
 ---
 
 ## Ingrédients

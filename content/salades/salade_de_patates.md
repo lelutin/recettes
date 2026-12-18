@@ -2,9 +2,9 @@
 title: "Salade de patates"
 summary: "Salade de patates typique aux cornichons et aneth"
 tags:
- - plat_principal
- - plat_entrée
- - protéine_oeuf
+ - plat::principal
+ - plat::entrée
+ - protéine::oeuf
  - végétarien
 ---
 

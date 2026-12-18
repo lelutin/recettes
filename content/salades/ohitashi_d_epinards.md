@@ -2,8 +2,8 @@
 title: "ほうれん草のお浸し (hourensou no ohitashi - ohitashi d'épinards)"
 summary: "Salade fraîche d'épinards avec dashi"
 tags:
- - plat_accompagnement
- - provenance_japon
+ - plat::accompagnement
+ - provenance::japon
  - vegan
 ---
 

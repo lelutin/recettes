@@ -2,9 +2,9 @@
 title: "Ribollita"
 summary: "Soupe aux tomates et fèves blanches"
 tags:
- - plat_principal
+ - plat::principal
  - fêves
- - provenance_italie
+ - provenance::italie
 ---
 
 ## Ingrédients

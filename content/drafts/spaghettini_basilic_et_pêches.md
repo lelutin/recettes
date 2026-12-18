@@ -1,7 +1,7 @@
 ---
 title: "Pâtes minces au basilic et pêches"
 tags:
- - plat_principal
+ - plat::principal
 ---
 
 ## Ingrédients

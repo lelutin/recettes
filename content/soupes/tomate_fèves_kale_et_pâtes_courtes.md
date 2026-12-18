@@ -2,8 +2,8 @@
 title: "Soupe tomate aux fèves et au choux frisé avec pâtes courtes"
 summary: "Une soupe aux tomates et herbes liée au pain et avec des fèves"
 tags:
- - plat_principal
- - protéine_légumineuse
+ - plat::principal
+ - protéine::légumineuse
 ---
 
 ## Ingrédients

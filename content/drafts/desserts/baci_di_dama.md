@@ -2,8 +2,8 @@
 title: "Baci di dama"
 summary: "Petit sandwitch de biscuits aux noisettes et chocolat"
 tags:
- - plat_dessert
- - provenance_italie
+ - plat::dessert
+ - provenance::italie
 ---
 
 ## Ingrédients

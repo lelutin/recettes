@@ -2,9 +2,9 @@
 title: "Chakchouka"
 summary: "Compote de tomates et poivrons légèrement épicée"
 tags:
- - plat_principal
- - protéine_oeuf
- - provenance_tunisie
+ - plat::principal
+ - protéine::oeuf
+ - provenance::tunisie
 ---
 
 ## Ingrédients

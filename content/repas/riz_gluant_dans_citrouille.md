@@ -2,8 +2,8 @@
 title: "Riz gluant aux champignons dans une citrouille"
 summary: "Le riz gluant peut être cuit dans une citrouille ou pas"
 tags:
- - plat_principal
- - protéine_soya
+ - plat::principal
+ - protéine::soya
  - vegan
 ---
 

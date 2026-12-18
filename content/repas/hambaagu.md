@@ -2,14 +2,14 @@
 title: "ハンバーグ (Habaagu)"
 summary: "Boullette de hamburger avec une sauce au vin, servie sur du riz"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - boeuf
  - porc
  - produit_laitier
  - lait
- - protéine_oeuf
- - provenance_japon
+ - protéine::oeuf
+ - provenance::japon
 ---
 
 ## Ingrédients

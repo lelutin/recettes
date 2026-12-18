@@ -1,9 +1,9 @@
 ---
 title: "Bruschetta"
 tags:
- - plat_accompagnement
- - plat_entrée
- - provenance_italie
+ - plat::accompagnement
+ - plat::entrée
+ - provenance::italie
 ---
 
 ## Ingrédients

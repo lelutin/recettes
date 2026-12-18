@@ -2,8 +2,8 @@
 title: "Sufganiyot"
 summary: "Beigne fourré à la framboise servi pour la Hanukka"
 tags:
- - plat_dessert
- - provenance_israel
+ - plat::dessert
+ - provenance::israel
 ---
 
 ## Ingrédients

@@ -1,9 +1,9 @@
 ---
 title: "カツサンド (Sandwitch tonkatsu)"
 tags:
- - plat_principal
+ - plat::principal
  - porc
- - japon
+ - provenance::japon
 ---
 
 ## Ingrédients

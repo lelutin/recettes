@@ -2,12 +2,12 @@
 title: "Salade de Yasma"
 summary: "Salade de concombre, oignon, tomate et halloumi. Aussi connu comme salade tunisienne"
 tags:
- - plat_entrée
+ - plat::entrée
  - salade
  - végétarien
  - produit_laitier
  - fromage
- - provenance_palestine
+ - provenance::palestine
  - vegan
 ---
 

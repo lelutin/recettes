@@ -2,7 +2,7 @@
 title: "Riz à sushi"
 tags:
  - élément_de_base
- - japon
+ - provenance::japon
 ---
 
 ## Ingrédients

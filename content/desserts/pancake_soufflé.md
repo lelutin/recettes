@@ -2,10 +2,10 @@
 title: "Pancake soufflé"
 summary: "Moitié crêpe, moitié soufflé. Le résultat est super moëlleux"
 tags:
- - plat_dessert
+ - plat::dessert
  - végétarien
- - provenance_japon
- - protéine_oeuf
+ - provenance::japon
+ - protéine::oeuf
 ---
 
 ## Ingrédients

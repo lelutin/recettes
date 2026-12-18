@@ -2,7 +2,7 @@
 title: "Biscuits tendres au beurre d'arachide"
 summary: "Croustillants à l'extérieur mais tendres au milieu"
 tags:
- - plat_dessert
+ - plat::dessert
 ---
 
 ## Ingrédients

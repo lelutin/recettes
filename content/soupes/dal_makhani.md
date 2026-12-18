@@ -2,10 +2,10 @@
 title: "Dal makhani"
 summary: "Soupe crémeuse de haricots urd et haricot rouge au beurre"
 tags:
- - plat_principal
- - plat_accompagnement
- - protéine_légumineuse
- - provenance_inde
+ - plat::principal
+ - plat::accompagnement
+ - protéine::légumineuse
+ - provenance::inde
  - vegan
 ---
 

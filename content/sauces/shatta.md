@@ -4,7 +4,7 @@ summary: "Une sauce palestinienne bien épicée"
 tags:
  - condiment
  - épicé
- - provenance_palestine
+ - provenance::palestine
  - vegan
 ---
 

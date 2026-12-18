@@ -2,10 +2,10 @@
 title: "スープカレー (suupu karee - soupe au cari)"
 summary: "Bouillon aux épices avec poulet et légumes"
 tags:
- - plat_principal
- - protéine_viande
- - provenance_japon
- - provenance_hokkaido
+ - plat::principal
+ - protéine::viande
+ - provenance::japon
+ - provenance::hokkaido
 ---
 
 ## Ingrédients

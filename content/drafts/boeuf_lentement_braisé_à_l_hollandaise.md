@@ -1,7 +1,7 @@
 ---
 title: "Draadjesvlees (Ragoût de boeuf lentement braisé à l'hollandaise)"
 tags:
- - plat_principal
+ - plat::principal
  - boeuf
 ---
 

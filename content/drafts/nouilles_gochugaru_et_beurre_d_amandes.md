@@ -1,11 +1,11 @@
 ---
 title: "Nouilles au gochugaru et au beurre d'amandes"
 tags:
- - plat_principal
+ - plat::principal
  - quelle protéine
- - plat_accompagnement
- - plat_entrée
- - plat_dessert
+ - plat::accompagnement
+ - plat::entrée
+ - plat::dessert
 ---
 
 ## Ingrédients

@@ -2,10 +2,10 @@
 title: "Masoor dal tadka"
 summary: "Une soupe aux lentilles rouges"
 tags:
- - plat_principal
- - plat_accompagnement
- - protéine_féculent
- - provenance_inde
+ - plat::principal
+ - plat::accompagnement
+ - protéine::féculent
+ - provenance::inde
 ---
 
 ## Ingrédients

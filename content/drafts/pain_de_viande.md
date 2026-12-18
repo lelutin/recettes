@@ -1,8 +1,8 @@
 ---
 title: "Pain de viande"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
 ---
 ## Ingrédients
 

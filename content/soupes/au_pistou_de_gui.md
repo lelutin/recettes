@@ -2,12 +2,12 @@
 title: "Soupe au pistou de Gui"
 summary: "Une version de 'la vraie' soupe au pistou"
 tags:
- - plat_principal
- - protéine_légumineuse
+ - plat::principal
+ - protéine::légumineuse
  - végétarien
  - produit_laitier
- - provenance_france
- - provenance_provence
+ - provenance::france
+ - provenance::provence
 ---
 
 ## Ingrédients

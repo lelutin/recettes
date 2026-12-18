@@ -2,7 +2,7 @@
 title: "Sauce ragù"
 tags:
  - condiment
- - protéine_viande
+ - protéine::viande
 ---
 ## Ingrédients
 

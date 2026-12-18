@@ -1,11 +1,11 @@
 ---
 title: "5 salades faciles"
 tags:
- - plat_principal
+ - plat::principal
  - quelle protéine
- - plat_accompagnement
- - plat_entrée
- - plat_dessert
+ - plat::accompagnement
+ - plat::entrée
+ - plat::dessert
 ---
 TODO: split en 5 fichiers
 

@@ -2,11 +2,11 @@
 title: "Saumon teriyaki"
 summary: "Mélange de poisson gras et sauce sucrée-salée"
 tags:
- - plat_principal
- - protéine_poisson
+ - plat::principal
+ - protéine::poisson
  - saumon
  - mahi-mahi
- - provenance_japon
+ - provenance::japon
 ---
 
 ## Ingrédients

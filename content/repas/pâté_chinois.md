@@ -2,11 +2,11 @@
 title: "Pâté chinois"
 summary: "C'est presque comme un hachi parmentier, ou un shepard's pie .... mais pas tout à fait"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - boeuf
  - porc
- - provenance_québec
+ - provenance::québec
 ---
 
 ## Ingrédients

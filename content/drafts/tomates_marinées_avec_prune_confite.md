@@ -1,7 +1,7 @@
 ---
 title: "Tomates marinées avec prune confite"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
 ---
 
 ## Ingrédients

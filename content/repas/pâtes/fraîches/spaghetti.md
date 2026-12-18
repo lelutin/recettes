@@ -2,9 +2,9 @@
 title: "Spaghetti frais"
 summary: "Pâtes fraîches faciles"
 tags:
- - protéine_oeuf
+ - protéine::oeuf
  - ingrédient_intermédiaire
- - provenance_italie
+ - provenance::italie
 ---
 
 ## Ingrédients

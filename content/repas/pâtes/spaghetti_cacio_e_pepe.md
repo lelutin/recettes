@@ -2,9 +2,9 @@
 title: "Spaghetti cacio e pepe"
 summary: "Une des recettes de base de pâtes romaines: fromage et poivre"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
- - provenance_italie
+ - provenance::italie
 ---
 
 ## Ingrédients

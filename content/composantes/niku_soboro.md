@@ -2,12 +2,12 @@
 title: "肉そぼろ (niku soboro)"
 summary: "Viande hachée fortement assaisonnée et transformée en petits grains"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - boeuf
- - protéine_fruit_de_mer
+ - protéine::fruit_de_mer
  - sauce_d_huître
- - provenance_japon
+ - provenance::japon
 ---
 
 ## Ingrédients

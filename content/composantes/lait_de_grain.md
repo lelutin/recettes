@@ -3,7 +3,7 @@ title: "Lait de grain"
 summary: "Liquide extrait de grains pressés"
 tags:
  - ingrédient_intermédiaire
- - provenance_amérique_du_nord
+ - provenance::amérique_du_nord
 ---
 
 ## Ingrédients

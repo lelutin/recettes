@@ -3,8 +3,8 @@ title: "Salade de roquette à la betterave et fromage de chèvre"
 summary: "Un mélange d'amertume, de crémeux et de vinaigré"
 tags:
  - produit_laitier
- - plat_accompagnement
- - plat_entrée
+ - plat::accompagnement
+ - plat::entrée
 ---
 
 ## Ingrédients

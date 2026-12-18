@@ -2,12 +2,12 @@
 title: "Gratin Dauphinois"
 summary: "Entrée copieuse, mais crémeuse"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - produit_laitier
  - crème
  - beurre
  - lait
- - provenance_france
+ - provenance::france
 ---
 
 ## Ingrédients

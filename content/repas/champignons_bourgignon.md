@@ -2,7 +2,7 @@
 title: "Champignons bourguignon"
 summary: "Version vegan du boeuf bourguignon avec des champignons"
 tags:
- - plat_principal
+ - plat::principal
  - vegan
 ---
 

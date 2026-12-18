@@ -2,8 +2,8 @@
 title: "Soupe de bébé maïs"
 summary: "Soupe crémeuse au maïs"
 tags:
- - plat_entrée
- - provenance_amérique_du_nord
+ - plat::entrée
+ - provenance::amérique_du_nord
 ---
 
 ## Ingrédients

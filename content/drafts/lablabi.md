@@ -1,7 +1,7 @@
 ---
 title: "Lablabi tunisien"
 tags:
- - plat_principal
+ - plat::principal
  - pois chiche
  - thon (optionnel)
  - oeuf

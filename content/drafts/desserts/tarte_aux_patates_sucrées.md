@@ -1,7 +1,7 @@
 ---
 title: "Tarte aux patates sucrées"
 tags:
- - plat_dessert
+ - plat::dessert
  - vegan
 ---
 ## Ingrédients

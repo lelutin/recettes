@@ -2,9 +2,9 @@
 title: "Soupe aux lentilles, citron et yogourt"
 summary: "Une soupe aux lentilles réconfortante avec du yogourt au citron qui l'emporte beaucoup plus loin"
 tags:
- - plat_accompagnement
- - plat_entrée
- - protéine_légumineuse
+ - plat::accompagnement
+ - plat::entrée
+ - protéine::légumineuse
  - produit_laitier
  - yogourt
  - végétarien

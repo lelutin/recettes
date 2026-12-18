@@ -3,7 +3,7 @@ title: "出し (dashi)"
 summary: "Bouillon simple à l'algue, aux flocons de poisson et champignons"
 tags:
  - ingrédient_intermédiaire
- - provenance_japon
+ - provenance::japon
  - vegan
 ---
 

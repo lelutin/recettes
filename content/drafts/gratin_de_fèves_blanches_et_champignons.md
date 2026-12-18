@@ -1,8 +1,8 @@
 ---
 title: "Gratin de fèves blanches et champignons"
 tags:
- - plat_principal
- - protéine_légumineuse
+ - plat::principal
+ - protéine::légumineuse
  - vegan
 ---
 ## Ingrédients

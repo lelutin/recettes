@@ -1,11 +1,11 @@
 ---
 title: "Burger au Whiskey"
 tags:
- - plat_principal
+ - plat::principal
  - quelle protéine
- - plat_accompagnement
- - plat_entrée
- - plat_dessert
+ - plat::accompagnement
+ - plat::entrée
+ - plat::dessert
 ---
 
 ## Ingrédients

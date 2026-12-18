@@ -2,8 +2,8 @@
 title: "Nouilles avec sauce à l'ail noir et au piment"
 summary: "Un goût style mélasse et piment"
 tags:
- - plat_principal
- - plat_accompagnement
+ - plat::principal
+ - plat::accompagnement
  - vegan
 ---
 

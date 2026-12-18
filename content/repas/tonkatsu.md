@@ -2,10 +2,10 @@
 title: "豚カツ (tonkatsu)"
 summary: "Escaloppes de porc frites, servies comme plat principal avec salade de choux ou bien utilisées dans la composition de d'autres plats"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - ingrédient_intermédiaire
- - provenance_japon
+ - provenance::japon
 ---
 
 ## Ingrédients

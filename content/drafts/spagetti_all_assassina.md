@@ -1,13 +1,13 @@
 ---
 title: "Nom de la recette"
 tags:
- - plat_principal
- - protéine_quoi
+ - plat::principal
+ - protéine::quoi
  - ingrédient_intermédiaire
- - plat_accompagnement
- - plat_entrée
- - plat_dessert
- - provenance_où
+ - plat::accompagnement
+ - plat::entrée
+ - plat::dessert
+ - provenance::où
 ---
 
 ## Ingrédients

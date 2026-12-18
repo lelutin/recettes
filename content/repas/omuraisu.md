@@ -2,11 +2,11 @@
 title: "オムライス(Omuraisu)"
 summary: "Omelette sur du riz au poulet et ketchup"
 tags:
- - plat_principal
- - protéine_oeuf
- - protéine_viande
+ - plat::principal
+ - protéine::oeuf
+ - protéine::viande
  - poulet
- - provenance_japon
+ - provenance::japon
 ---
 
 ## Ingrédients

@@ -1,8 +1,8 @@
 ---
 title: "حُمُّص (hummus)"
 tags:
- - protéine_légumineuse
- - plat_accompagnement
+ - protéine::légumineuse
+ - plat::accompagnement
 ---
 
 ## Ingrédients

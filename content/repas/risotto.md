@@ -2,13 +2,13 @@
 title: "Risotto à quatre saveurs différentes"
 summary: "La base est la même, mais chaque choix de saveur donne un résultat totalement différent"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
  - végétarien
  - produit_laitier
  - fromage
  - beurre
- - provenance_italie
+ - provenance::italie
 ---
 
 ## Ingrédients

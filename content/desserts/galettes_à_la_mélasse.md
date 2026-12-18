@@ -2,14 +2,14 @@
 title: "Galettes à la mélasse"
 summary: "Les biscuits parfait qui sont vendus beaucoup trop cher à l'épicerie"
 tags:
-  - plat_dessert
-  - biscuit
-  - sucré
-  - végétarien
-  - protéine_oeuf
-  - produit_laitier
-  - lait
-  - beurre
+ - plat::dessert
+ - biscuit
+ - sucré
+ - végétarien
+ - protéine::oeuf
+ - produit_laitier
+ - lait
+ - beurre
 ---
 
 * [Ustensiles](#ustensiles)

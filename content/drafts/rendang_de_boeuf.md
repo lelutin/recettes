@@ -1,10 +1,10 @@
 ---
 title: "Rendang de boeuf"
 tags:
- - plat_principal
- - protéine_viande
- - provenance_indonésie
- - provenance_malaisie
+ - plat::principal
+ - protéine::viande
+ - provenance::indonésie
+ - provenance::malaisie
 ---
 ## Ingrédients
 

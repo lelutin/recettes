@@ -2,10 +2,10 @@
 title: "Quiche lorraine"
 summary: "Version classique de la quiche au jambon"
 tags:
- - plat_principal
- - protéine_oeuf
- - protéine_viande
- - provenance_france
+ - plat::principal
+ - protéine::oeuf
+ - protéine::viande
+ - provenance::france
 ---
 
 ## Ingrédients

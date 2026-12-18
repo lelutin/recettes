@@ -2,9 +2,9 @@
 title: "두부조림 (dubu jorim - tofu braisé)"
 summary: "Tofu légèrement braisé dans une sauce salée et épicée"
 tags:
- - plat_accompagnement
- - protéine_soya
- - provenance_corée
+ - plat::accompagnement
+ - protéine::soya
+ - provenance::corée
  - vegan
 ---
 

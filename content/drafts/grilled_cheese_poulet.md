@@ -1,7 +1,7 @@
 ---
 title: "Grilled cheese burger au poulet"
 tags:
- - plat_principal
+ - plat::principal
  - poulet
 ---
 ## Ingrédients

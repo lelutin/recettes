@@ -2,8 +2,8 @@
 title: "물냉면 (mul-naengmyeon)"
 summary: "Nouilles froides avec bouillon glacé"
 tags:
- - plat_principal
- - provenance_corée
+ - plat::principal
+ - provenance::corée
 ---
 
 ## Ingrédients

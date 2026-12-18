@@ -2,15 +2,15 @@
 title: "Flammeküeche"
 summary: "Pâte fine avec sauce fromage, lardons et oignons"
 tags:
- - plat_entrée
- - plat_principal
+ - plat::entrée
+ - plat::principal
  - produit_laitier
  - fromage
  - crème_fraîche
- - protéine_viande
+ - protéine::viande
  - lardons
- - provenance_france
- - provenance_alsace
+ - provenance::france
+ - provenance::alsace
 ---
 
 ## Ingrédients

@@ -2,9 +2,9 @@
 title: "大根の漬物 (daikon no tsukemono - daikon mariné)"
 summary: "Daikon légèrement fermenté et sucré dans du vinaigre"
 tags:
- - plat_accompagnement
- - plat_entrée
- - provenance_japon
+ - plat::accompagnement
+ - plat::entrée
+ - provenance::japon
  - vegan
 ---
 

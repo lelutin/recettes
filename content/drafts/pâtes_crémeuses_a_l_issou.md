@@ -1,8 +1,8 @@
 ---
 title: "Pâtes crémeuses à l'issou"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - poulet
 ---
 ## Ingrédients

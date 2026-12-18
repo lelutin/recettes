@@ -2,9 +2,9 @@
 title: "Bacon glacé miel et ail"
 summary: "A la fois un dessert et un snack salé"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - ingrédient_intermédiaire
- - protéine_viande
+ - protéine::viande
  - porc
 ---
 

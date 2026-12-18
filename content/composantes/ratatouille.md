@@ -2,12 +2,12 @@
 title: "Ratatouille"
 summary: "Compote de légumes d'automne qui peut être utilisée de plein de façons"
 tags:
- - plat_principal
- - plat_accompagnement
+ - plat::principal
+ - plat::accompagnement
  - ingrédient_intermédiaire
  - condiment
- - provenance_france
- - provenance_provence
+ - provenance::france
+ - provenance::provence
  - vegan
 ---
 

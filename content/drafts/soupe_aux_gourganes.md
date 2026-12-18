@@ -1,10 +1,10 @@
 ---
 title: "Soupe aux gourganes"
 tags:
- - plat_principal
- - protéine_légumineuse
+ - plat::principal
+ - protéine::légumineuse
  - protéin_viande
- - provenance_saguenay_lac_saint-jean
+ - provenance::saguenay_lac_saint-jean
 ---
 ## Ingrédients
 

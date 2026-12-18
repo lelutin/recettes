@@ -1,7 +1,7 @@
 ---
 title: "Oeufs pochés avec chèvre et ratatouille"
 tags:
- - plat_principal
+ - plat::principal
  - ratatouille
  - oeuf
  - fromage

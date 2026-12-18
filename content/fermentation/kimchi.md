@@ -2,9 +2,9 @@
 title: "Kimchi"
 summary: "Choux fermenté dans une sauce épicée"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - condiment
- - provenance_corée
+ - provenance::corée
 ---
 
 ## Ingrédients

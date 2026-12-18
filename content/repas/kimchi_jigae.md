@@ -2,10 +2,10 @@
 title: "김치찌개 (kimchi jigae)"
 summary: "Soupe au kimchi"
 tags:
- - plat_principal
- - protéine_viande
- - protéine_soya
- - provenance_corée
+ - plat::principal
+ - protéine::viande
+ - protéine::soya
+ - provenance::corée
 ---
 
 ## Ingrédients

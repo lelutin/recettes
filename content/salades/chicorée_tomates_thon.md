@@ -2,10 +2,10 @@
 title: "Salade de chicorée avec tomates et thon"
 summary: "Superbe mélange de goûts dans une salade rapide à faire"
 tags:
- - plat_principal
- - plat_accompagnement
- - plat_entrée
- - protéine_poisson
+ - plat::principal
+ - plat::accompagnement
+ - plat::entrée
+ - protéine::poisson
 ---
 
 ## Ingrédients

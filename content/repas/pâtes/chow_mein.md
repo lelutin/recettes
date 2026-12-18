@@ -2,10 +2,10 @@
 title: "Chow mein, immitation Panda Express"
 summary: "Version maison du chow mein d'une chaîne très connue de restaurants"
 tags:
- - plat_principal
- - protéine_fruit_de_mer
+ - plat::principal
+ - protéine::fruit_de_mer
  - sauce_d_huître
- - provenance_chine
+ - provenance::chine
 ---
 
 ## Ingrédients

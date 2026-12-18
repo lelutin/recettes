@@ -2,8 +2,8 @@
 title: "Oeufs braisés aux poireaux et za'atar"
 summary: "Des oeufs encore coulant avec des poireaux bien cuits relevés au za'atar"
 tags:
- - plat_principal
- - protéine_oeuf
+ - plat::principal
+ - protéine::oeuf
  - produit_laitier
  - fromage
  - beurre

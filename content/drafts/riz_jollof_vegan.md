@@ -1,8 +1,8 @@
 ---
 title: "Riz Jollof végan"
 tags:
- - plat_principal
- - protéine_légumineuse
+ - plat::principal
+ - protéine::légumineuse
  - vegan
 ---
 ## Ingrédients

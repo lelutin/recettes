@@ -1,8 +1,8 @@
 ---
 title: "Bonbons aux patates"
 tags:
- - plat_dessert
- - provenance_québec
+ - plat::dessert
+ - provenance::québec
 ---
 ## Ingrédients
 

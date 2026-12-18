@@ -2,9 +2,9 @@
 title: "昆布の佃煮 (konbu no tsukudani)"
 summary: "Salade de konbu et flocons de poisson"
 tags:
- - plat_accompagnement
- - protéine_poisson
- - provenance_japon
+ - plat::accompagnement
+ - protéine::poisson
+ - provenance::japon
 ---
 
 ## Ingrédients

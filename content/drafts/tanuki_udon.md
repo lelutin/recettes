@@ -1,8 +1,8 @@
 ---
 title: "冷やしたぬきうどん(hiyashi tanuki udon)"
 tags:
- - plat_principal
- - provenance_japon
+ - plat::principal
+ - provenance::japon
 ---
 ## Ingrédients
 

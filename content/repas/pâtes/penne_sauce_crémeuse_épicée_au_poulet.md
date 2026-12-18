@@ -1,7 +1,7 @@
 ---
 title: "Penne à la sauce crémeuse épicée"
 tags:
- - plat_principal
+ - plat::principal
  - produit_laitier
  - poulet
 ---

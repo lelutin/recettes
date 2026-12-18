@@ -2,10 +2,10 @@
 title: "Jambalaya à la Cajun"
 summary: "Riz au poulet et saucisses avec la trinité cajun de légumes"
 tags:
- - plat_principal
+ - plat::principal
  - poulet
  - saucisse
- - provenance_états_unis
+ - provenance::états_unis
 ---
 
 ## Ingrédients

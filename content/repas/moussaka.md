@@ -2,11 +2,11 @@
 title: "Moussaka"
 summary: "Un plat chaud et réconfortant de patates et aubergines avec une sauce tomate à la viande et béchamel gratinée"
 tags:
- - plat_principal
- - protéine_viande
- - protéine_oeuf
+ - plat::principal
+ - protéine::viande
+ - protéine::oeuf
  - produit_laitier
- - provenance_grèce
+ - provenance::grèce
 ---
 
 ## Ingrédients

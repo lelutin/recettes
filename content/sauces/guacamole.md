@@ -4,7 +4,7 @@ summary: "Sauce crémeuse à l'avocat"
 tags:
  - condiment
  - vegan
- - provenance_mexique
+ - provenance::mexique
 ---
 
 ## Ingrédients

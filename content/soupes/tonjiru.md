@@ -3,9 +3,9 @@ title: "豚汁 (tonjiru)"
 summary: "Soupe de légumes racines au porc et miso"
 tags:
  - protéin_viande
- - plat_accompagnement
- - plat_entrée
- - provenance_japon
+ - plat::accompagnement
+ - plat::entrée
+ - provenance::japon
 ---
 
 ## Ingrédients

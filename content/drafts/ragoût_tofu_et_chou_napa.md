@@ -2,8 +2,8 @@
 title: "Ragoût de tofu au choux napa"
 summary: "Un ragoût d'automne réconfortant"
 tags:
- - plat_principal
- - protéine_soya
+ - plat::principal
+ - protéine::soya
  - vegan
 ---
 

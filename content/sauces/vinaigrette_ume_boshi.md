@@ -4,7 +4,7 @@ summary: "Vinaigrette pour salade avec une prune vinaigrée"
 tags:
  - condiment
  - vegan
- - provenance_japon
+ - provenance::japon
 ---
 
 ## Ingrédients

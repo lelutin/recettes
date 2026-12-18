@@ -2,13 +2,13 @@
 title: "Rouleaux printaniers vietnamiens avec crevettes et porc"
 summary: "Un plat qui se mange aussi bien frais préparé que dans un parc"
 tags:
- - plat_principal
- - plat_entrée
- - protéine_fruit_de_mer
+ - plat::principal
+ - plat::entrée
+ - protéine::fruit_de_mer
  - crevette
- - protéine_viande
+ - protéine::viande
  - porc
- - provenance_vietnam
+ - provenance::vietnam
 ---
 
 ## Ingrédients

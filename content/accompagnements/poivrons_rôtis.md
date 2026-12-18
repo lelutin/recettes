@@ -2,7 +2,7 @@
 title: "Poivrons rôtis"
 summary: "Les poivrons rôtis prennent un peu de temps à cuire mais leur goût gagne beaucoup de saveur"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - ingrédient_intermédiaire
  - vegan
 ---

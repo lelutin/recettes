@@ -1,9 +1,9 @@
 ---
 title: "叉燒 (char siu)"
 tags:
- - protéine_viande
+ - protéine::viande
  - ingrédient_intermédiaire
- - provenance_chine
+ - provenance::chine
 ---
 
 ## Ingrédients

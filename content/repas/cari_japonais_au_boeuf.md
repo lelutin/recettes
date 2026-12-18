@@ -2,10 +2,10 @@
 title: "Cari japonais au boeuf"
 summary: "Boeuf braisé au cari avec légumes racines"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - boeuf
- - provenance_japon
+ - provenance::japon
 ---
 
 ## Ingrédients

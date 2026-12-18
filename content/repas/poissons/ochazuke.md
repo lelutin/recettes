@@ -2,9 +2,9 @@
 title: "お茶漬け (ochazuke)"
 summary: "Saumon ou autre poisson gras grillé sur un lit de riz arrosé au thé vert"
 tags:
- - plat_principal
- - protéine_poisson
- - provenance_japon
+ - plat::principal
+ - protéine::poisson
+ - provenance::japon
 ---
 
 ## Ingrédients

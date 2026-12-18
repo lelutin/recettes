@@ -2,11 +2,11 @@
 title: "Salade Niçoise"
 summary: "Salade de légumes frais avec oeufs durs, thon et olives"
 tags:
- - plat_principal
- - protéine_poisson
- - protéine_oeuf
- - provenance_france
- - provenance_nice
+ - plat::principal
+ - protéine::poisson
+ - protéine::oeuf
+ - provenance::france
+ - provenance::nice
 ---
 
 ## Ingrédients

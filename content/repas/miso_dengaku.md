@@ -2,10 +2,10 @@
 title: "味噌田楽 (miso dengaku - plat glacé au miso)"
 summary: "Un plat généralement vegan salé et sucré"
 tags:
- - plat_principal
- - plat_accompagnement
- - protéine_soya
- - provenance_japon
+ - plat::principal
+ - plat::accompagnement
+ - protéine::soya
+ - provenance::japon
 ---
 
 ## Ingrédients

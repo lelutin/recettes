@@ -2,9 +2,9 @@
 title: "滷肉飯 (Lu Rou Fan)"
 summary: "poitrine de porc braisée dans une sauce salée/sucrée"
 tags:
- - plat_principal
- - protéine_viande
- - provenance_taïwan
+ - plat::principal
+ - protéine::viande
+ - provenance::taïwan
 ---
 
 ## Ingrédients

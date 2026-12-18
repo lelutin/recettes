@@ -2,9 +2,9 @@
 title: "味噌汁(Soupe miso)"
 summary: "La classique soupe au miso et tofu"
 tags:
- - plat_entrée
- - protéine_soya
- - provenance_japon
+ - plat::entrée
+ - protéine::soya
+ - provenance::japon
 ---
 
 ## Ingrédients

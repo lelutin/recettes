@@ -2,12 +2,12 @@
 title: "Porotos granados"
 summary: "Fèves cuites dans un bouillon avec citrouille, carottes et maïs"
 tags:
- - plat_principal
- - plat_entrée
- - protéine_légumineuse
+ - plat::principal
+ - plat::entrée
+ - protéine::légumineuse
  - produit_laitier
  - lait
- - provenance_chili
+ - provenance::chili
  - automne
 ---
 

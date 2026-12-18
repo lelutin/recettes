@@ -4,7 +4,7 @@ summary: "Version simplifiée du beurre blanc"
 tags:
  - ingrédient_intermédiaire
  - sauce
- - provenance_france
+ - provenance::france
 ---
 
 ## Ingrédients

@@ -2,12 +2,12 @@
 title: "Rougail à la saucisse"
 summary: "Saucisses dans une compote à la tomate"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - saucisse
  - porc
- - provenance_réunion
- - provenance_france
+ - provenance::réunion
+ - provenance::france
 ---
 
 ## Ingrédients

@@ -2,10 +2,10 @@
 title: "Rogan josh"
 summary: "Agneau braisé au yogourt et épices"
 tags:
- - plat_principal
- - protéine_viande
- - provenance_inde
- - provenance_kashmir
+ - plat::principal
+ - protéine::viande
+ - provenance::inde
+ - provenance::kashmir
 ---
 
 ## Ingrédients

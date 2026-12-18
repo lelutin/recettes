@@ -2,8 +2,8 @@
 title: "Risotto aux fruits de mer"
 summary: "un risotto aux crevettes, moules et calmars"
 tags:
- - plat_principal
- - protéine_poisson
+ - plat::principal
+ - protéine::poisson
 ---
 
 ## Ingrédients

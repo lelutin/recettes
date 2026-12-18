@@ -1,8 +1,8 @@
 ---
 title: "Tajine à la poêle"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
 ---
 ## Ingrédients
 

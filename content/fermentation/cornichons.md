@@ -2,10 +2,10 @@
 title: "Cornichons lacto-fermentés"
 summary: "Concombres sûris par fermentation"
 tags:
-  - plat_accompagnement
-  - ingrédient_intermédiaire
-  - fermentation
-  - vegan
+ - plat::accompagnement
+ - ingrédient_intermédiaire
+ - fermentation
+ - vegan
 ---
 
 ## Ingrédients

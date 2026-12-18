@@ -1,7 +1,7 @@
 ---
 title: "Fettucine bolognese à l'ail et aux champignons"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
  - végétarien
 ---

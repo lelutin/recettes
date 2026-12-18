@@ -2,7 +2,7 @@
 title: "Speculoos"
 summary: "Version belge du biscuit aux épices"
 tags:
- - plat_dessert
+ - plat::dessert
 ---
 
 ## Ingrédients

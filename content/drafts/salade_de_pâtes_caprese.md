@@ -1,9 +1,9 @@
 ---
 title: "Salade de pâtes Caprese"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
- - plat_entrée
+ - plat::entrée
  - végétarien
 ---
 

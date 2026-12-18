@@ -2,10 +2,10 @@
 title: "Burger de poulet frit au cornichon"
 summary: "Marinde, pannure et sauce mayo aux cornichons dans un burger au poulet frit"
 tags:
- - plat_{principal,accompagnement,entrée,dessert}
- - protéine_{viande,poisson,soya,oeuf}
+ - plat::{principal,accompagnement,entrée,dessert}
+ - protéine::{viande,poisson,soya,oeuf}
  - ingrédient_intermédiaire
- - provenance_où
+ - provenance::où
 ---
 
 ## Ingrédients

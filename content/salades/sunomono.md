@@ -2,8 +2,8 @@
 title: "酢の物 (sunomono)"
 summary: "Salade rafraîchissante de concombres et algues"
 tags:
- - plat_accompagnement
- - provenance_japon
+ - plat::accompagnement
+ - provenance::japon
  - vegan
 ---
 

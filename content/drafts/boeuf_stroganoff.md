@@ -1,7 +1,7 @@
 ---
 title: "Boeuf Stroganoff"
 tags:
- - plat_principal
+ - plat::principal
  - viande
 ---
 

@@ -2,10 +2,10 @@
 title: "Nom de la recette"
 summary: "courte phrase qui décrit le plat"
 tags:
- - plat_{principal,accompagnement,entrée,dessert}
- - protéine_{viande,poisson,soya,oeuf}
+ - plat::{principal,accompagnement,entrée,dessert}
+ - protéine::{viande,poisson,soya,oeuf}
  - ingrédient_intermédiaire
- - provenance_où
+ - provenance::où
 ---
 
 ## Ingrédients

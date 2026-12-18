@@ -1,7 +1,7 @@
 ---
 title: "Bouchées à la reine"
 tags:
- - plat_principal
+ - plat::principal
  - porc
  - france
 ---

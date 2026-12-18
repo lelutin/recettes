@@ -2,13 +2,13 @@
 title: "Zuurkool Stamppot (Patates pilées à la choucroute)"
 summary: "Des patates pilées all-dressed. La choucroute et la pomme amènent une complexité intéressante"
 tags:
- - plat_principal
- - plat_accompagnement
+ - plat::principal
+ - plat::accompagnement
  - produit_laitier
  - fromage
- - protéine_viande
+ - protéine::viande
  - porc
- - provenance_pays_bas
+ - provenance::pays_bas
 ---
 
 ## Ingrédients

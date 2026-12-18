@@ -2,11 +2,11 @@
 title: "Salade 'méditerranéenne' au faux féta"
 summary: "Feta et pois chiches sur plein de légumes"
 tags:
- - plat_principal
- - plat_entrée
- - plat_accompagnement
- - protéine_soya
- - protéine_légumineuse
+ - plat::principal
+ - plat::entrée
+ - plat::accompagnement
+ - protéine::soya
+ - protéine::légumineuse
  - vegan
 ---
 

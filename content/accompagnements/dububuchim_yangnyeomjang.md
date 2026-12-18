@@ -2,9 +2,9 @@
 title: "두부부침양념장 (Dububuchim-yangnyeomjang)"
 summary: "Accompagnement de tofu grillé avec une sauce piquante"
 tags:
- - plat_accompagnement
- - protéine_soya
- - provenance_corée
+ - plat::accompagnement
+ - protéine::soya
+ - provenance::corée
  - vegan
 ---
 

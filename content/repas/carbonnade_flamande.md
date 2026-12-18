@@ -2,9 +2,9 @@
 title: "Carbonnade"
 summary: "Boeuf braisé à la bière"
 tags:
- - plat_principal
- - protéine_viande
- - provenance_belgique
+ - plat::principal
+ - protéine::viande
+ - provenance::belgique
 ---
 
 ## Ingrédients

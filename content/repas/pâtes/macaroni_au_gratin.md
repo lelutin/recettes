@@ -2,7 +2,7 @@
 title: "Macaroni au gratin"
 summary: "Aussi connu comme macaroni au fromage ou mac & cheese"
 tags:
- - plat_principal
+ - plat::principal
  - produit_laitier
  - lait
  - fromage

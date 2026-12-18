@@ -2,9 +2,9 @@
 title: "'Couscous' de chou-fleur"
 summary: "chou-fleur émiété qui rappelle vaguement un couscous"
 tags:
- - plat_accompagnement
- - plat_principal
- - protéine_noix
+ - plat::accompagnement
+ - plat::principal
+ - protéine::noix
  - cachous
  - vegan
 ---

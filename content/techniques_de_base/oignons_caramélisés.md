@@ -2,7 +2,7 @@
 title: "Oignons caramélisés"
 summary: "Des oignons, mais encore plus sucrés!"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - condiment
  - ingrédient_intermédiaire
  - végétarien

@@ -2,8 +2,8 @@
 title: "Mapo tofu végétarien"
 summary: "Sans viande, mais quand même bien épicé"
 tags:
- - plat_principal
- - protéine_soya
+ - plat::principal
+ - protéine::soya
  - vegan
 ---
 

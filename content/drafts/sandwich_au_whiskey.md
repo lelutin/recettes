@@ -1,8 +1,8 @@
 ---
 title: "Sandwitch au whiskey"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - produit_laitier
 ---
 ## Ingrédients

@@ -2,13 +2,13 @@
 title: "Soupe au pistou de Nana"
 summary: "La soupe au pistou de mon enfance"
 tags:
- - plat_principal
- - protéine_légumineuse
+ - plat::principal
+ - protéine::légumineuse
  - végétarien
  - produit_laitier
  - fromage
- - provenance_france
- - provenance_provence
+ - provenance::france
+ - provenance::provence
 ---
 
 

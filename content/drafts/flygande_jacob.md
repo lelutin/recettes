@@ -2,9 +2,9 @@
 title: "Flygande Jacob"
 summary: "Stew de poulet à la banane et aux arachides"
 tags:
- - plat_principal
- - protéine_viande
- - provenance_suède
+ - plat::principal
+ - protéine::viande
+ - provenance::suède
 ---
 
 ## Ingrédients

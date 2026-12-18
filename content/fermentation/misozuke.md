@@ -2,9 +2,9 @@
 title: "味噌漬け (misozuke)"
 summary: "Marinade/fermentation au miso pour légumes et autres"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - ingrédient_intermédiaire
- - provenance_japon
+ - provenance::japon
  - vegan
 ---
 

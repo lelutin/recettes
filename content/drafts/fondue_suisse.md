@@ -1,7 +1,7 @@
 ---
 title: "Fondue suisse au fromage"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
  - végétarien
  - suisse

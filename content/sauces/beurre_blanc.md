@@ -4,7 +4,7 @@ summary: "Du beurre transformé en sauce avec échalotte et vin"
 tags:
  - ingrédient_intermédiaire
  - sauce
- - provenance_france
+ - provenance::france
 ---
 
 ## Ingrédients

@@ -2,9 +2,9 @@
 title: "キャベツの浅漬け (kyabetsu no asazuke - choux légèrement fermenté)"
 summary: "Fermentation rapide de choux, concombre et kombu"
 tags:
- - plat_accompagnement
- - plat_entrée
- - provenance_japon
+ - plat::accompagnement
+ - plat::entrée
+ - provenance::japon
  - vegan
 ---
 

@@ -2,8 +2,8 @@
 title: "비빔냉면 (bibim-naengmyeon)"
 summary: "nouilles froides avec sauce épicée"
 tags:
- - plat_principal
- - provenance_corée
+ - plat::principal
+ - provenance::corée
 ---
 
 ## Ingrédients

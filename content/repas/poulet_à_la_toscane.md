@@ -2,11 +2,11 @@
 title: "Poulet à la Toscane"
 summary: "Poulet cuit dans une sauce à la crème et aux tomates séchées"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - produit_laitier
- - provenance_italie
- - provenance_toscane
+ - provenance::italie
+ - provenance::toscane
 ---
 
 ## Ingrédients

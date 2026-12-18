@@ -2,12 +2,12 @@
 title: "Galette au sarrasin"
 summary: "Version resto de la galette bretonne au sarrasin"
 tags:
- - plat_principal
- - protéine_viande
- - protéine_oeuf
+ - plat::principal
+ - protéine::viande
+ - protéine::oeuf
  - fromage
- - provenance_france
- - provenance_bretagne
+ - provenance::france
+ - provenance::bretagne
 ---
 
 ## Ingrédients

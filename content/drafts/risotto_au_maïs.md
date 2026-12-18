@@ -2,8 +2,8 @@
 title: "Risotto au maïs"
 summary: "Un risotto avec un goût concentré de maïs"
 tags:
- - plat_principal
- - protéine_{viande,poisson,soya,oeuf}
+ - plat::principal
+ - protéine::{viande,poisson,soya,oeuf}
 ---
 
 ## Ingrédients

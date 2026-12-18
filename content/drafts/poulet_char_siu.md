@@ -1,9 +1,9 @@
 ---
 title: "Poulet char siu"
 tags:
- - plat_principal
- - protéine_viande
- - provenance_chine
+ - plat::principal
+ - protéine::viande
+ - provenance::chine
 ---
 ## Ingrédients
 

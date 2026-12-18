@@ -1,10 +1,10 @@
 ---
 title: "チキンカツカレー(chicken fried cutlet)"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - poulet
- - provenance_japon
+ - provenance::japon
 ---
 ## Ingrédients
 

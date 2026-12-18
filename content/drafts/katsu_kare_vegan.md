@@ -2,8 +2,8 @@
 title: "Katsu Kare au tofu"
 summary: "Escaloppe de tofu pannée et frite accompagnée de cari japonais"
 tags:
- - plat_principal
- - protéine_soya
+ - plat::principal
+ - protéine::soya
  - vegan
 ---
 

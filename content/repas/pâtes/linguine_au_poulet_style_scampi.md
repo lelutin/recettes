@@ -2,9 +2,9 @@
 title: "Linguine au poulet style scampi"
 summary: "Plat de nouilles avec une sauce beurre ail et vin mais avec du poulet au lieu de crevettes"
 tags:
- - plat_principal
+ - plat::principal
  - poulet
- - provenance_états-unis
+ - provenance::états-unis
 ---
 
 ## Ingrédients

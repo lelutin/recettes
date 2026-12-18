@@ -2,14 +2,14 @@
 title: "Déjeuner aux oeufs avec labneh et tomates au four"
 summary: "Oeufs durs ou pochés avec sauce au yogourt et tomates"
 tags:
- - plat_déjeuner
- - plat_principal
- - protéine_oeuf
+ - plat::déjeuner
+ - plat::principal
+ - protéine::oeuf
  - produit_laitier
  - yogourt
  - labneh
  - fusion_cultures
- - provenance_palestine
+ - provenance::palestine
 ---
 
 ## Ingrédients

@@ -2,12 +2,12 @@
 title: "Spaghetti alla carbonara"
 summary: "Une des recettes de base de pâtes romaines: lardons, oeufs, fromage et poivre"
 tags:
- - plat_principal
+ - plat::principal
  - produit_laitier
  - crème
- - protéine_viande
+ - protéine::viande
  - pancetta
- - provenance_italie
+ - provenance::italie
 ---
 
 ## Ingrédients

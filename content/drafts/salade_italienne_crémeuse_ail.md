@@ -1,8 +1,8 @@
 ---
 title: "Salade 'italienne' à la sauce crémeuse à l'ail"
 tags:
- - plat_principal
- - plat_entrée
+ - plat::principal
+ - plat::entrée
  - carnivore
 ---
 

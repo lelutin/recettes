@@ -1,7 +1,7 @@
 ---
 title: "Burrito vegan"
 tags:
- - plat_principal
+ - plat::principal
  - fêves
 ---
 ## Ingrédients

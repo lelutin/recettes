@@ -2,10 +2,10 @@
 title: "Croque Monsieur"
 summary: "Sandwitch simple et réconfortant, mais bien gras"
 tags:
- - plat_principal
- - protéine_viande
- - protéine_fromage
- - provenance_france
+ - plat::principal
+ - protéine::viande
+ - protéine::fromage
+ - provenance::france
 ---
 
 ## Ingrédients

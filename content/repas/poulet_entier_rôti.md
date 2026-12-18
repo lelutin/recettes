@@ -2,12 +2,12 @@
 title: "Poulet entier rôti"
 summary: "Comment faire cuire un poulet entier au four"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - poulet
- - plat_accompagnement
- - plat_entrée
- - plat_dessert
+ - plat::accompagnement
+ - plat::entrée
+ - plat::dessert
 ---
 
 ## Ingrédients

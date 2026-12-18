@@ -1,8 +1,8 @@
 ---
 title: "Spaghetti aux boulettes avec une sauce aux tomates"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - boeuf
 ---
 

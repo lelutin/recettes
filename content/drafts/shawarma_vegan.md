@@ -1,8 +1,8 @@
 ---
 title: "Shawarma vegan"
 tags:
- - plat_principal
- - protéine_tofu
+ - plat::principal
+ - protéine::soya
  - vegan
 ---
 

@@ -2,9 +2,9 @@
 title: "Bessara"
 summary: "Soupe ou trempette dépendant à quel point on réduit le liquide. Plein de goût concentré"
 tags:
- - plat_entrée
- - protéine_légumineuse
- - provenance_maroc
+ - plat::entrée
+ - protéine::légumineuse
+ - provenance::maroc
 ---
 
 ## Ingrédients

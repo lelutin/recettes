@@ -2,9 +2,9 @@
 title: "Salade de cresson avec coeur de palmier, maïs et tomates"
 summary: "Un mélange de plusieurs choses fraîches"
 tags:
- - plat_principal
- - plat_accompagnement
- - plat_entrée
+ - plat::principal
+ - plat::accompagnement
+ - plat::entrée
  - vegan
 ---
 

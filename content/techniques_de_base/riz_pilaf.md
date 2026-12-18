@@ -2,9 +2,9 @@
 title: "Riz pilaf"
 summary: "Du riz avec un peu plus de consistence et arômes grillés."
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - ingrédient_intermédiaire
- - protéine_viande
+ - protéine::viande
 ---
 
 ## Ingrédients

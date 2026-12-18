@@ -1,7 +1,7 @@
 ---
 title: "Pudding au chia"
 tags:
- - plat_dessert
+ - plat::dessert
  - vegan
 ---
 

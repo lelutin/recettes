@@ -1,11 +1,11 @@
 ---
 title: "3 salades"
 tags:
- - plat_principal
+ - plat::principal
  - quelle protéine
- - plat_accompagnement
- - plat_entrée
- - plat_dessert
+ - plat::accompagnement
+ - plat::entrée
+ - plat::dessert
 ---
 
 TODO un fichier pour chaque salade

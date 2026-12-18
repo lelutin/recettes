@@ -2,9 +2,9 @@
 title: "Nouilles à l'ail style San Francisco"
 summary: "Mélange de cultures vietnamiennes et italiennes comme à San Francisco"
 tags:
- - plat_principal
- - provenance_états-unis
- - provenance_san_francisco
+ - plat::principal
+ - provenance::états-unis
+ - provenance::san_francisco
  - végétarien
 ---
 

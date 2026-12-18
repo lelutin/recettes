@@ -1,7 +1,7 @@
 ---
 title: "Appelmoes (sauce aux pommes)"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - hollande
 ---
 

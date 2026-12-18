@@ -3,8 +3,8 @@ title: "塩鮭 (shiozake)"
 summary: "Saumon préservé par salaison"
 tags:
  - ingrédient_intermédiaire
- - protéine_poisson
- - provenance_japon
+ - protéine::poisson
+ - provenance::japon
 ---
 
 ## Ingrédients

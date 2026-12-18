@@ -1,7 +1,7 @@
 ---
 title: "Salade César au pouler grillé"
 tags:
- - plat_principal
+ - plat::principal
  - poulet
 ---
 

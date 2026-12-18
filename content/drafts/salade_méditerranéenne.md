@@ -1,7 +1,7 @@
 ---
 title: "Salade méditerranéenne"
 tags:
- - plat_principal
+ - plat::principal
  - pois_chiches
  - fromage
 ---

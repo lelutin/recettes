@@ -2,10 +2,10 @@
 title: "두부김치 (dubu kimchi - tofu au kimchi)"
 summary: "Tofu bouilli avec mélange de kimchi et porc"
 tags:
- - plat_principal
- - protéine_viande
- - protéine_soya
- - provenance_corée
+ - plat::principal
+ - protéine::viande
+ - protéine::soya
+ - provenance::corée
 ---
 
 ## Ingrédients

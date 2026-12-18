@@ -2,8 +2,8 @@
 title: "Soupe de lentilles aux tomates"
 summary: "Soupe végétarienne épaisse et réconfortante"
 tags:
- - plat_principal
- - protéine_féculent
+ - plat::principal
+ - protéine::féculent
 ---
 
 ## Ingrédients

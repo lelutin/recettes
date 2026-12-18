@@ -1,10 +1,10 @@
 ---
 title: "Bucatini all'Amatriciana"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
  - pancetta
- - provenance_italie
+ - provenance::italie
 ---
 ## Ingrédients
 

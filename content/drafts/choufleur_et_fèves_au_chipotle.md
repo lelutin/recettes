@@ -1,8 +1,8 @@
 ---
 title: "Choufleur et fèves au chipotle"
 tags:
- - plat_principal
- - protéine_légumineuse
+ - plat::principal
+ - protéine::légumineuse
  - vegan
 ---
 

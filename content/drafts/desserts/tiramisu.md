@@ -2,8 +2,8 @@
 title: "Tiramisu"
 summary: "Dessert crémeux au chocolat et café"
 tags:
- - plat_dessert
- - provenance_italie
+ - plat::dessert
+ - provenance::italie
 ---
 
 ## Ingrédients

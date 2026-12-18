@@ -2,9 +2,9 @@
 title: "Fettucine Alfredo"
 summary: "Recette de pâtes du restaurant Alfredo alla scrofa"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
- - provenance_italie
+ - provenance::italie
  - végétarien
 ---
 

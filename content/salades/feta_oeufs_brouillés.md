@@ -5,11 +5,11 @@ tags:
  - végétarien
  - salade
  - rapide
- - protéine_oeuf
+ - protéine::oeuf
  - produit_laitier
  - fromage
- - plat_principal
- - plat_entrée
+ - plat::principal
+ - plat::entrée
 ---
 
 

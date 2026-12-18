@@ -2,14 +2,14 @@
 title: "Crêpes"
 summary: "Mon interprétation de la recette de mon père"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - saucisse
  - produit_laitier
  - lait
  - fromage
- - protéine_oeuf
- - plat_dessert
+ - protéine::oeuf
+ - plat::dessert
 ---
 
 

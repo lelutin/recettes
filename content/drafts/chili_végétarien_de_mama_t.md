@@ -2,9 +2,9 @@
 title: "Chili végétarien de Mama T"
 summary: "chili vegan aux 4 piments"
 tags:
- - plat_principal
- - protéine_légumineuse
- - provenance_hawaii
+ - plat::principal
+ - protéine::légumineuse
+ - provenance::hawaii
  - vegan
 ---
 

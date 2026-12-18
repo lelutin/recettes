@@ -2,8 +2,8 @@
 title: "Crème brûlée"
 tags:
  - produit_laitier
- - plat_dessert
- - provenance_france
+ - plat::dessert
+ - provenance::france
  - végétarien
 ---
 ## Ingrédients

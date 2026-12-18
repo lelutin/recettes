@@ -1,7 +1,7 @@
 ---
 title: "Penne sauce à la vodka"
 tags:
- - plat_principal
+ - plat::principal
 ---
 
 ## Ingrédients

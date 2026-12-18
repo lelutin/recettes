@@ -1,7 +1,7 @@
 ---
 title: "Orzotto à l'épinard et l'artichaud"
 tags:
- - plat_principal
+ - plat::principal
  - crème
 ---
 

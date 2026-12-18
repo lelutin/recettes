@@ -1,7 +1,7 @@
 ---
 title: "Agneau et orzo"
 tags:
- - plat_principal
+ - plat::principal
  - agneau
 ---
 

@@ -2,10 +2,10 @@
 title: "Salade de lentilles, concombres et olives"
 summary: "Salade froide moutarde et olives"
 tags:
- - plat_principal
- - plat_accompagnement
- - plat_entrée
- - protéine_légumineuse
+ - plat::principal
+ - plat::accompagnement
+ - plat::entrée
+ - protéine::légumineuse
  - vegan
 ---
 

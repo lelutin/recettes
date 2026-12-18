@@ -2,7 +2,7 @@
 title: "Frites rôties à l'ail et au parmesan"
 summary: "Des frites, mais avec un peu plus de goût"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - ingrédient_intermédiaire
  - produit_laitier
  - fromage

@@ -1,11 +1,11 @@
 ---
 title: "Salade frisée aux oeufs, jambon et pomme"
 tags:
- - plat_principal
+ - plat::principal
  - oeuf
  - jambon
- - plat_accompagnement
- - plat_entrée
+ - plat::accompagnement
+ - plat::entrée
 ---
 
 ## Ingrédients

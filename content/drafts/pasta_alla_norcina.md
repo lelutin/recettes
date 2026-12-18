@@ -1,7 +1,7 @@
 ---
 title: "Pasta alla norcina"
 tags:
- - plat_principal
+ - plat::principal
  - fromage
  - italie
 ---

@@ -2,12 +2,12 @@
 title: "Boeuf au broccoli"
 summary: "Bouchées de boeuf mariné avec brocoli dans une sauce salée"
 tags:
- - plat_principal
- - protéine_viande
+ - plat::principal
+ - protéine::viande
  - boeuf
- - protéine_fruit_de_mer
+ - protéine::fruit_de_mer
  - sauce_d_huître
- - provenance_chine
+ - provenance::chine
 ---
 
 ## Ingrédients

@@ -1,7 +1,7 @@
 ---
 title: "Quiche ratatouille chèvre"
 tags:
- - plat_principal
+ - plat::principal
  - végératrien
  - ratatouille
  - oeuf

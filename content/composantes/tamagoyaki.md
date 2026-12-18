@@ -2,10 +2,10 @@
 title: "卵焼き (tamagoyaki)"
 summary: "Comment préparer des oeufs sucrés en un rouleau"
 tags:
- - plat_accompagnement
+ - plat::accompagnement
  - ingrédient_intermédiaire
- - protéine_oeuf
- - provenance_japon
+ - protéine::oeuf
+ - provenance::japon
 ---
 
 ## Ingrédients

@@ -2,8 +2,8 @@
 title: "Ramen vegan à la sauce soya"
 summary: "Version vegan du classique 'shouyu ramen'"
 tags:
- - plat_principal
- - protéine_soya
+ - plat::principal
+ - protéine::soya
  - vegan
 ---
 

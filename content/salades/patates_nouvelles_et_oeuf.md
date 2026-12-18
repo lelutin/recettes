@@ -2,9 +2,9 @@
 title: "Salade de patates nouvelles et oeufs"
 summary: "Salade froide crémeuse"
 tags:
- - plat_principal
- - plat_entrée
- - protéine_oeuf
+ - plat::principal
+ - plat::entrée
+ - protéine::oeuf
 ---
 
 ## Ingrédients

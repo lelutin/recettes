@@ -4,7 +4,7 @@ summary: "Du bon riz un peu plus ferme mais collant."
 tags:
  - ingrédient_intermédiaire
  - vegan
- - provenance_japon
+ - provenance::japon
 ---
 
 ## Ingrédients

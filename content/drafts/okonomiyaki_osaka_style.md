@@ -1,11 +1,11 @@
 ---
 title: "お好み焼き (Okonomiyaki) Osaka style"
 tags:
- - plat_principal
- - oeuf
- - crevette
- - japon
- - Osaka
+ - plat::principal
+ - protéine::oeuf
+ - protéine::fruit_de_mer
+ - provenance::japon
+ - provenance::osaka
 ---
 
 ## Ingrédients

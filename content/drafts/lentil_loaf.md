@@ -1,8 +1,8 @@
 ---
 title: "Pain de lentilles (lentil loaf)"
 tags:
- - plat_principal
- - protéine_légumineuses
+ - plat::principal
+ - protéine::légumineuse
  - vegan
 ---
 

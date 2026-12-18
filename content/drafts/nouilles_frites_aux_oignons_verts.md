@@ -1,7 +1,7 @@
 ---
 title: "葱油拌面 (cong you ban mian - Nouilles frites aux oignons verts)"
 tags:
- - plat_principal
+ - plat::principal
  - taiwan
 ---
 

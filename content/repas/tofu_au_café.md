@@ -2,9 +2,9 @@
 title: "Tofu au café"
 summary: "Sauce sirupeuse sucrée/salée au café sur du tofu doré"
 tags:
- - plat_principal
- - plat_accompagnement
- - protéine_soya
+ - plat::principal
+ - plat::accompagnement
+ - protéine::soya
  - vegan
 ---
 

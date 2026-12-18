@@ -2,16 +2,16 @@
 title: "Coquilles St-Jacques au gratin"
 summary: "Mollusque au fromage"
 tags:
-  - plat_principal
-  - plat_accompagnement
-  - plat_entrée
-  - protéine_fruit_de_mer
-  - pétoncle
-  - protéine_poisson
-  - produit_laitier
-  - beurre
-  - crème
-  - fromage
+ - plat::principal
+ - plat::accompagnement
+ - plat::entrée
+ - protéine::fruit_de_mer
+ - pétoncle
+ - protéine::poisson
+ - produit_laitier
+ - beurre
+ - crème
+ - fromage
 ---
 
 

@@ -2,9 +2,9 @@
 title: "콩국수 (kong guksu) express"
 summary: "Nouilles froides dans un bouillon glacé au soya. Version express avec tofu"
 tags:
- - plat_principal
- - protéine_soya
- - provenance_corée
+ - plat::principal
+ - protéine::soya
+ - provenance::corée
 ---
 
 ## Ingrédients

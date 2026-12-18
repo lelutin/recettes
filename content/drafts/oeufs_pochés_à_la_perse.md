@@ -1,7 +1,7 @@
 ---
 title: "Oeufs pochés à la perse"
 tags:
- - plat_principal
+ - plat::principal
  - oeuf
  - yogourt
 ---

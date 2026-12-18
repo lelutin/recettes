@@ -1,8 +1,8 @@
 ---
 title: "Oeufs mimosa"
 tags:
- - plat_entrée
- - plat_accompagnement
+ - plat::entrée
+ - plat::accompagnement
  - oeuf
  - france
 ---

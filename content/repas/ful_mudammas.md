@@ -2,14 +2,14 @@
 title: "Ful mudammas"
 summary: "Trempette aux fêves pour un super déjeuner"
 tags:
- - plat_accompagnement
- - plat_entrée
+ - plat::accompagnement
+ - plat::entrée
  - vegan
- - protéine_légumineuse
- - provenance_palestine
- - provenance_égypte
- - provenance_liban
- - provenance_soudan
+ - protéine::légumineuse
+ - provenance::palestine
+ - provenance::égypte
+ - provenance::liban
+ - provenance::soudan
 ---
 
 ## Ingrédients

@@ -2,7 +2,7 @@
 title: "Petits pains au fromage et beurre à l'ail"
 tags:
  - fromage
- - plat_accompagnement
+ - plat::accompagnement
 ---
 ## Ingrédients
 

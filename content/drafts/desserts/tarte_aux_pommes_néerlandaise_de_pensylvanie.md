@@ -2,10 +2,10 @@
 title: "Tarte aux pommes néerlandaise de la pennsylvanie"
 summary: "Une tarte aux pommes simples mais délicieuse. La version pensylvannienne de la fameuse tarte néerlandaise"
 tags:
- - plat_dessert
- - provenance_pennsylvanie
- - provenance_états_unis
- - provenance_pays_bas
+ - plat::dessert
+ - provenance::pennsylvanie
+ - provenance::états_unis
+ - provenance::pays_bas
 ---
 
 ## Ingrédients
