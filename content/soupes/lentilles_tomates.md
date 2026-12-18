@@ -8,12 +8,14 @@ tags:
 
 ## Ingrédients
 
-Donne 6 portions
+Donne 12 portions
+
+TODO couper la qté en deux ou trois
 
 Lentilles et liquides:
 
 * 900 g de lentilles vertes, rincées à l’eau froide
-* 3,5–4 L de bouillon de légumes
+* 2.5L de bouillon de légumes
     * plus au besoin
 * 1 L (une boîte ou un peu plus) de tomates broyées
 
@@ -33,6 +35,8 @@ Herbes et épices:
     * 1.5 c. thé cumin moulu
     * 1 c. thé poivre noir moulu
         * plus une pincée pour finir
+    * 1.5 c. thé cannelle
+    * 1.5 c. thé issou
 * dans une boule à thé ou un infuseur:
     * 4–5 branches de thym frais
         * ou 1.5 c. thé de thym séché
