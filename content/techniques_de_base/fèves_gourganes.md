@@ -6,10 +6,6 @@ tags:
  - ingrédient_intermédiaire
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne TODO

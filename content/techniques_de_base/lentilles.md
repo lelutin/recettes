@@ -6,11 +6,6 @@ tags:
  - vegan
 ---
 
-* [Ingrédients](#ingrédients)
-* [Notes](#notes)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne TODO

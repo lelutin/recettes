@@ -6,11 +6,6 @@ tags:
  - vegan
 ---
 
-* [Ingrédients](#ingrédients)
-* [Notes](#notes)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne TODO
@@ -23,8 +18,8 @@ Donne TODO
 * Si c'est possible de choisir à l'épicerie, prendre ceux qui ont le chapeau
   avec plus de craques et des bosses comme plus entières (e.g. pas ceux qui ont
   l'air d'avoir été frottés)
-  * Choisir des champignons entiers plutôt que pré-coupés: ceux-ci n'auront pas
-    le plein goût que ceux entiers auront.
+    * Choisir des champignons entiers plutôt que pré-coupés: ceux-ci n'auront pas
+      le plein goût que ceux entiers auront.
 * On peut conserver l'eau de trempage pour ajouter du goût dans une autre
   recette. Par exemple si on a besoin d'un bouillon sans sel.
 * Temps de cuisson des chapeaux: en tranches minces, de 8 à 10 minutes; entier
@@ -33,8 +28,8 @@ Donne TODO
   et faire tremper environs 30 minutes. C'est un truc qui peut fonctionner mais
   les champignons auront peut-être encore quelques parties un peu plus dures
   que souhaité comme par exemple les queues.
-  * Si les champignons sont de très bonne qualité, c'est définitivement
-    recommandé d'utiliser de l'eau à température pièce.
+    * Si les champignons sont de très bonne qualité, c'est définitivement
+      recommandé d'utiliser de l'eau à température pièce.
 
 ## Instructions
 

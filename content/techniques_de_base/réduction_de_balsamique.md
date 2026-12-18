@@ -6,10 +6,6 @@ tags:
  - vegan
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne 0.5 tasse
@@ -22,9 +18,9 @@ Donne 0.5 tasse
 
 * Certaines personnes ajoutent 1 c. Table de sucre et une petite pincée de sel.
 * Peut être conservé dans le frigo dans un contenant hermétique jusqu'à 3 mois.
-  * Si la réduction devient un peu trop solide au frigo après quelque temps,
-    réchauffer le contenant de réduction dans un bol d'eau chaude avant
-    l'utilisation.
+    * Si la réduction devient un peu trop solide au frigo après quelque temps,
+      réchauffer le contenant de réduction dans un bol d'eau chaude avant
+      l'utilisation.
 * La qualité du vinaigre joue beaucoup pour des meilleurs résultats, mais du
   vinaigre d'épicerie fait très bien la job.
 * Ça fonctionne aussi bien avec juste du vinaigre, mais il faut le faire réduire

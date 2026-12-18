@@ -7,16 +7,12 @@ tags:
  - provenance_japon
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne TODO
 
 * 1 tasse de riz blanc à grains courts
-  * le riz à grains courts devient un peu plus collant que le medium
+    * le riz à grains courts devient un peu plus collant que le medium
 
 ## Instructions
 

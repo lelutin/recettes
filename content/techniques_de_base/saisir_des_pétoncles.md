@@ -7,10 +7,6 @@ tags:
  - pétoncle
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 * Pétoncles

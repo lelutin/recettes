@@ -6,11 +6,6 @@ tags:
  - ingrédient_intermédiaire
 ---
 
-* [Notes](#notes)
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne TODO
@@ -21,9 +16,9 @@ Donne TODO
 
 * On peut calculer environs 1/3 de tasse de pois chiches sec pour équivaloir à 1
   tasse de pois chiches en boîte.
-  * Pour une boite de 450g, on peut donc utiliser de 1 à 1.5 tasses de pois
-    secs. Les sources ne s'entendent pas vraiment sur une quantité exacte et le
-    résultat final dépend du temps de trempage et de cuisson.
+    * Pour une boite de 450g, on peut donc utiliser de 1 à 1.5 tasses de pois
+      secs. Les sources ne s'entendent pas vraiment sur une quantité exacte et le
+      résultat final dépend du temps de trempage et de cuisson.
 * On ne veut pas saler l'eau des pois chiches pendant la cuisson parce que ça
   rend leur peau plus dure et désagréable à manger.
 * On peut faire cuire les pois dans du bouillon, mais comme le dit le point

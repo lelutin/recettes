@@ -6,11 +6,6 @@ tags:
  - protéine_viande
 ---
 
-* [Ingrédients](#ingrédients)
-* [Equipement](#equipement)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne TODO
@@ -21,16 +16,16 @@ Donne TODO
 * 2 carottes moyennes, en gros dés
 * 2 feuilles de laurier
 * Aromates additionnels au goût:
-  * fresh sprigs of thyme
-  * parsley stems
-  * garlic cloves
-  * fennel fronds
-  * leek tops
-  * whole peppercorns
-  * tomato skins
+    * fresh sprigs of thyme
+    * parsley stems
+    * garlic cloves
+    * fennel fronds
+    * leek tops
+    * whole peppercorns
+    * tomato skins
 * 3L d'eau
 
-## Equipement
+## Outils
 
 * mijoteuse de 7L ou plus
 * filtre en métal fin

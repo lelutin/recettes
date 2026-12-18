@@ -8,19 +8,14 @@ tags:
  - végétarien
 ---
 
-* [Ingrédients](#ingrédients)
-* [Notes](#notes)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne TODO
 
 * 2 gros oignons, tranchés finement
 * 2 c. Table de beurre
-  * on peut aussi utiliser 2 c. Table d'huile d'olive
-  * ou encore 1 c. Table de beurre et 1 c. Table d'huile d'olive
+    * on peut aussi utiliser 2 c. Table d'huile d'olive
+    * ou encore 1 c. Table de beurre et 1 c. Table d'huile d'olive
 * sel
 
 Comme la recette est longue, il est recommandé de préparer beaucoup d'oignons

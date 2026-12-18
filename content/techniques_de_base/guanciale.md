@@ -6,10 +6,6 @@ tags:
  - protéine_viande
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne environs une portion
@@ -37,4 +33,4 @@ Préparation:
 ## Références
 
 * <https://www.youtube.com/watch?v=SsUGomHw85o>
-  * vers le début, il y a un exemple de comment préparer et cuire le guanciale
+    * vers le début, il y a un exemple de comment préparer et cuire le guanciale

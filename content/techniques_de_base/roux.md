@@ -6,10 +6,6 @@ tags:
  - végétarien
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Pour 1 tasse de liquide:

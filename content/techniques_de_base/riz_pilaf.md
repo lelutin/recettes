@@ -7,11 +7,6 @@ tags:
  - protéine_viande
 ---
 
-* [Ingrédients](#ingrédients)
-* [Notes](#notes)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 Donne TODO
@@ -21,7 +16,7 @@ Donne TODO
 * 0.5 oignon jaune, émincé
 * 0.5 c. thé sel
 * 1.75 tasse bouillon de poulet ou au légumes
-  * ou de l'eau, ou un mélange d'eau et de bouillon
+    * ou de l'eau, ou un mélange d'eau et de bouillon
 
 ## Notes
 

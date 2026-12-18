@@ -1,15 +1,11 @@
 ---
-title: '出し (dashi)'
+title: "出し (dashi)"
 summary: "Bouillon simple à l'algue, aux flocons de poisson et champignons"
 tags:
  - ingrédient_intermédiaire
  - provenance_japon
  - vegan
 ---
-
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
 
 ## Ingrédients
 
@@ -18,7 +14,7 @@ Donne 1L
 * 1L d'eau à température ambiante
 * 10g konbu
 * 20g katsuobushi (flocons de bonite séchée)
-  * Le bouillon n'est pas vegan si on inclue cet ingrédient
+    * Le bouillon n'est pas vegan si on inclue cet ingrédient
 * (optionnel) 20g shiitake séchés, rincés légèrement
 
 ## Instructions

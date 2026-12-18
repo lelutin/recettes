@@ -5,9 +5,6 @@ tags:
  - entretient
 ---
 
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Instructions
 
 1. Préchauffer le four à 350 degrés F.

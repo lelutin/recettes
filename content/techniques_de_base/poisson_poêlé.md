@@ -6,20 +6,16 @@ tags:
  - protéine_poisson
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 * filets de poisson, coupé en portions individuelles, environs 100 à 150g par
   personne
-  * c'est mieux avec la peau. Sinon commencer la cuisson du côté qui avait la
-    peau avant qu'elle soit enlevée.
-  * poisson à viande blanche comme tilapia, morue, bar, mérou, églefin,
-    poisson-chat, vivaneau
-  * le saumon peut aussi être cuit dans la poêle pour des bons résultats, mais
-    la cuisson est un peu plus longue
+    * c'est mieux avec la peau. Sinon commencer la cuisson du côté qui avait la
+      peau avant qu'elle soit enlevée.
+    * poisson à viande blanche comme tilapia, morue, bar, mérou, églefin,
+      poisson-chat, vivaneau
+    * le saumon peut aussi être cuit dans la poêle pour des bons résultats, mais
+      la cuisson est un peu plus longue
 
 ## Notes
 

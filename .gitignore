@@ -1,3 +1,2 @@
-/todo
-.hugo_build.lock
-/public
+.cache
+/site

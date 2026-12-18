@@ -1,14 +1,10 @@
 ---
-title: 'Comment faire cuire des saucisses'
+title: "Comment faire cuire des saucisses"
 summary: "Garder l'intérieur tendre tout en s'assurant que la cuisson soit bien faite"
 tags:
  - protéine_viande
  - ingrédient_intermédiaire
 ---
-
-* [Notes](#notes)
-* [Instructions](#instructions)
-* [Références](#références)
 
 ## Notes
 

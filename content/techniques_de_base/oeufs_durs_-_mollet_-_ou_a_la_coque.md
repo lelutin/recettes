@@ -6,10 +6,6 @@ tags:
  - protéine_oeuf
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 * Des oeufs

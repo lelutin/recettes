@@ -6,14 +6,10 @@ tags:
  - protéine_oeuf
 ---
 
-* [Ingrédients](#ingrédients)
-* [Instructions](#instructions)
-* [Références](#références)
-
 ## Ingrédients
 
 * Oeufs
-  * Les oeufs doivent être le plus frais possible
+    * Les oeufs doivent être le plus frais possible
 * Vinaigre blanc (5cl par litre d'eau)
 
 ## Instructions
