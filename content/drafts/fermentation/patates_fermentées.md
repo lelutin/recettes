@@ -1,4 +1,22 @@
-# Patates fermentées
+---
+title: "Patates lactofermentées"
+summary: "patates fermentées roties"
+tags:
+ - ingrédient_intermédiare
+ - vegan
+---
+## Ingrédients
 
-à essayer: [http://phickle.com/roastedpotatoes/](patates fermentées roties)
+Donne X portions
 
+* X qté chose
+
+## Instructions
+
+Préparation:
+
+1. étapes générales à la recette
+
+## Références
+
+* <http://phickle.com/roastedpotatoes/>

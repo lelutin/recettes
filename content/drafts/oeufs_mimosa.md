@@ -4,32 +4,21 @@ tags:
  - plat::entrée
  - plat::accompagnement
  - oeuf
- - france
+ - provenance::france
 ---
 
 ## Ingrédients
 
-TODO
+Donne X portions
 
 * X qté chose
-* ...
-
-Notes additionnelles par rapport aux ingrédients, comme les choses pas
-obligatoires. Sinon effacer le paragraphe.
 
 ## Instructions
 
 Préparation:
 
 1. étapes générales à la recette
-2. ...
-
-Etapes alternatives 1:
-
-1. ...
-2. ...
 
 ## Références
 
 * <https://www.grands-meres.net/recette-des-oeufs-mimosa/>
-

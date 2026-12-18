@@ -4,31 +4,22 @@ tags:
  - plat::principal
  - végératrien
  - ratatouille
- - oeuf
+ - protéine::oeuf
  - fromage
 ---
 
 ## Ingrédients
 
-* X qté chose
-* ...
+Donne X portions
 
-Notes additionnelles par rapport aux ingrédients, comme les choses pas
-obligatoires. Sinon effacer le paragraphe.
+* X qté chose
 
 ## Instructions
 
 Préparation:
 
 1. étapes générales à la recette
-2. ...
-
-Etapes alternatives 1:
-
-1. ...
-2. ...
 
 ## Références
 
 * <https://www.cuisine-libre.org/quiche-ratatouille-chevre>
-

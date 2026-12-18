@@ -2,25 +2,22 @@
 title: "Agneau et orzo"
 tags:
  - plat::principal
+ - protéine::viande
  - agneau
 ---
 
 ## Ingrédients
 
-* TODO
-* ...
+Donne X portions
 
-Notes additionnelles par rapport aux ingrédients, comme les choses pas
-obligatoires. Sinon effacer le paragraphe.
+* ...
 
 ## Instructions
 
 Préparation:
 
 1. TODO
-2. ...
 
 ## Références
 
 * <https://food52.com/recipes/21102-greek-lamb-with-orzo>
-

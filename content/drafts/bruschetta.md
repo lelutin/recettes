@@ -8,6 +8,8 @@ tags:
 
 ## Ingrédients
 
+Donne X portions
+
 * 1 pound tomatoes (3 to 4 medium)
 * 1/4 cup packed fresh basil leaves
 * 1 tablespoon extra-virgin olive oil, plus more for brushing the baguette
@@ -38,5 +40,4 @@ Instructions
 
 ## Références
 
-* https://www.thekitchn.com/bruschetta-22925569
-
+* <https://www.thekitchn.com/bruschetta-22925569>

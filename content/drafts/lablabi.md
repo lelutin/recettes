@@ -10,23 +10,15 @@ tags:
 
 ## Ingrédients
 
-* X qté chose
-* ...
+Donne X portions
 
-Notes additionnelles par rapport aux ingrédients, comme les choses pas
-obligatoires. Sinon effacer le paragraphe.
+* X qté chose
 
 ## Instructions
 
 Préparation:
 
 1. étapes générales à la recette
-2. ...
-
-Etapes alternatives 1:
-
-1. ...
-2. ...
 
 ## Références
 
@@ -36,4 +28,3 @@ Etapes alternatives 1:
 * <https://www.youtube.com/watch?v=wb8FK8g3SRk>
 * <https://www.youtube.com/watch?v=MPqha63t_hM>
 * <https://www.youtube.com/watch?v=5xGf2ClMdI8>
-

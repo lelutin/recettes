@@ -6,8 +6,9 @@ tags:
 ---
 ## Ingrédients
 
+Donne X portions
+
 * X qté chose
-* ...
 
 ## Notes
 
@@ -25,16 +26,9 @@ tags:
 Préparation:
 
 1. étapes générales à la recette
-2. ...
-
-Etapes alternatives 1:
-
-1. ...
-2. ...
 
 ## Références
 
 * <https://www.youtube.com/watch?v=4qlbudFXSbo>
 * <https://www.youtube.com/watch?v=TMxDkHpXBVQ>
 * <https://www.insidetherustickitchen.com/italian-beef-ragu-classic-recipe/>
-

@@ -1,33 +1,24 @@
 ---
-title: "Nom de la recette"
+title: "Gâteau carré meringue et fruits"
 tags:
  - plat::principal
- - quelle protéine
+ - protéine::{viande,poisson,soya,oeuf}
  - plat::accompagnement
  - plat::entrée
  - plat::dessert
 ---
 ## Ingrédients
 
-* X qté chose
-* ...
+Donne X portions
 
-Notes additionnelles par rapport aux ingrédients, comme les choses pas
-obligatoires. Sinon effacer le paragraphe.
+* X qté chose
 
 ## Instructions
 
 Préparation:
 
 1. étapes générales à la recette
-2. ...
-
-Etapes alternatives 1:
-
-1. ...
-2. ...
 
 ## Références
 
 * <https://www.youtube.com/watch?v=tJGyoHxnbcA>
-

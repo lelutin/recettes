@@ -8,6 +8,8 @@ tags:
 ---
 ## Ingrédients
 
+Donne X portions
+
 * X qté chose
 
 ## Outils
@@ -24,4 +26,3 @@ Préparation:
 ## Références
 
 * <https://www.youtube.com/watch?v=2d5itWdDe24>
-

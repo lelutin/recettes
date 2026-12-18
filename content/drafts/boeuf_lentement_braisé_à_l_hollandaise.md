@@ -2,10 +2,13 @@
 title: "Draadjesvlees (Ragoût de boeuf lentement braisé à l'hollandaise)"
 tags:
  - plat::principal
+ - protéine::viande
  - boeuf
 ---
 
 ## Ingrédients
+
+Donne X portions
 
 * 1kg boeuf pour ragoût
 * 50g (3 1/2 c. table) beurre
@@ -56,4 +59,3 @@ Notes:
 ## Références
 
 * <https://www.thespruceeats.com/traditional-dutch-slow-braised-beef-1128786>
-

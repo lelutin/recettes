@@ -2,22 +2,22 @@
 title: "Riz frit au poulet, à la crevette et à l'anana"
 tags:
  - plat::principal
- - quelle protéine
+ - protéine::{viande,poisson,soya,oeuf}
  - plat::accompagnement
  - plat::entrée
  - plat::dessert
 ---
 ## Ingrédients
 
+Donne X portions
+
 * X qté chose
-* ...
 
 ## Instructions
 
 Préparation:
 
 1. étapes générales à la recette
-2. ...
 
 ## Références
 

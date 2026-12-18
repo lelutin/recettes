@@ -2,10 +2,12 @@
 title: "葱油拌面 (cong you ban mian - Nouilles frites aux oignons verts)"
 tags:
  - plat::principal
- - taiwan
+ - provenance::taiwan
 ---
 
 ## Ingrédients
+
+Donne X portions
 
 * 3 tablespoons cooking oil
 * 2 stalks scallion roots trimmed and cut into strips
@@ -32,4 +34,3 @@ Préparation:
 ## Références
 
 * <https://rasamalaysia.com/taiwanese-scallion-oil-noodles-recipe/>
-

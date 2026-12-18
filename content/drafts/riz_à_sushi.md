@@ -23,4 +23,3 @@ Préparation:
 ## Références
 
 * <https://justhungry.com/handbook/cooking-courses/japanese-cooking-101-lesson-2-bonus-sushi-rice-chirashizushi>
-

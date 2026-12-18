@@ -2,10 +2,12 @@
 title: "Appelmoes (sauce aux pommes)"
 tags:
  - plat::accompagnement
- - hollande
+ - provenance::pays_bas
 ---
 
 ## Ingrédients
+
+Donne X portions
 
 * 4 pommes, pelées, coeurs retirés et coupées en petits dés. Une ou plusieurs
   des sortes suivantes:
@@ -47,4 +49,3 @@ Pour faire chauffer les ingrédients au micro-ondes:
 ## Références
 
 * <https://www.thespruceeats.com/dutch-apple-sauce-1128948>
-

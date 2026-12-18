@@ -2,10 +2,12 @@
 title: "Crêpe aux oignons verts"
 tags:
  - plat::accompagnement
- - chine
+ - provenance::chine
 ---
 
 ## Ingrédients
+
+Donne X portions
 
 * 1 1/2 cups all-purpose flour
 * 1 teaspoon salt
@@ -57,4 +59,3 @@ Step-by-Step on How to Fry Scallion Pancakes:
 * <https://rasamalaysia.com/green-onion-scallion-pancake/>
 * <https://www.youtube.com/watch?v=CCl4vgq1zYU>
 * <https://www.youtube.com/watch?v=JzHX4JKsblM>
-

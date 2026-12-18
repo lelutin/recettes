@@ -9,19 +9,16 @@ tags:
 
 ## Ingrédients
 
-* TODO
+Donne X portions
 
-Notes additionnelles par rapport aux ingrédients, comme les choses pas
-obligatoires. Sinon effacer le paragraphe.
+* TODO
 
 ## Instructions
 
 Préparation:
 
 1. TODO
-2. ...
 
 ## Références
 
 * <https://justhungry.com/proper-swiss-cheese-fondue>
-

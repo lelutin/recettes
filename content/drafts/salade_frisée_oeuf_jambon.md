@@ -10,6 +10,8 @@ tags:
 
 ## Ingrédients
 
+Donne X portions
+
 * vinaire de xérès ou de vin
 * 1 pomme
 * 50g noix de grenoble
@@ -24,14 +26,7 @@ tags:
 Préparation:
 
 1. étapes générales à la recette
-2. ...
-
-Etapes alternatives 1:
-
-1. ...
-2. ...
 
 ## Références
 
 * <https://www.marmiton.org/recettes/recette_frisee-oeuf-jambon-et-pomme_30019.aspx>
-

@@ -3,28 +3,20 @@ title: "Pasta alla norcina"
 tags:
  - plat::principal
  - fromage
- - italie
+ - provenance::italie
 ---
 
 ## Ingrédients
 
-* X qté chose
-* ...
+Donne X portions
 
-Notes additionnelles par rapport aux ingrédients, comme les choses pas
-obligatoires. Sinon effacer le paragraphe.
+* X qté chose
 
 ## Instructions
 
 Préparation:
 
 1. étapes générales à la recette
-2. ...
-
-Etapes alternatives 1:
-
-1. ...
-2. ...
 
 ## Références
 

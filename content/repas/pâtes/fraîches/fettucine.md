@@ -9,13 +9,13 @@ tags:
 
 ## Ingrédients
 
-Pour deux:
+Donne deux portions:
 
 * 90g farine de blé type 00
 * 90g semoule de blé entier type 0
 * 2 oeufs
 
-Pour 6 (instructions originales du vidéo):
+Pour 6 portions (instructions originales du vidéo):
 
 * 250g farine de blé type 00
 * 250g semoule de blé entier type 0

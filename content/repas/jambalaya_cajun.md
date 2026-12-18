@@ -10,6 +10,8 @@ tags:
 
 ## Ingrédients
 
+Donne TODO
+
 * 2 c. Table + 0.5 tasse huile de canola
 * 2 cuisses de poulet
     * ou cuisses de dinde

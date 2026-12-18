@@ -2,12 +2,14 @@
 title: "Pain doré"
 tags:
  - plat::principal
- - quelle protéine
+ - protéine::{viande,poisson,soya,oeuf}
  - plat::accompagnement
  - plat::entrée
  - plat::dessert
 ---
 ## Ingrédients
+
+Donne X portions
 
 * X qté chose
 
@@ -25,4 +27,3 @@ Préparation:
 
 * <https://www.youtube.com/watch?v=ikZqHAXdWUw>
 * <https://lesoeufs.ca/recettes/pain-dore-classique/>
-
