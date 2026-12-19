@@ -13,10 +13,16 @@ Ce site utilise [zensical](https://github.com/zensical/zensical)
 ### Afficher les modifications locales
 
 Avec l'image docker de zensical on peut avoir une version locale du site web qui
-se met à jour automatiquement dès qu'on modifie un fichier.
+se met à jour automatiquement dès qu'on modifie un fichier. Comme le site
+utilise un thème qui ne vient pas avec zensical on doit étendre l'image pour y
+inclure le thème. C'est seulement nécessaire de rebâtir l'image de temps en
+temps pour obtenir les nouveautés de l'image zensical officielle:
 
-      podman pull docker.io/zensical/zensical:latest
-      podman run --rm -it -p 8000:8000 -v .:/docs zensical/zensical
+      podman build --tag zensical-catppuccin:latest .
+
+Une fois qu'on a notre image, on peut afficher le site:
+
+      podman run --rm -it -p 8000:8000 -v .:/docs zensical-catppuccin:latest
 
 ## Accès direct aux fichiers
 
