@@ -52,9 +52,9 @@ Préparation:
    d'aluminium dans le moule à pâte et presser doucement pour qu'il se rende
    dans les coins. On peut en mettre une deuxième épaisseur pour bien tenir la
    pâte.
-   * La méthode avec papier d'aluminium de Jacques Pépin remplace la méthode
-     avec papier parchemin et pois de cuisson. On peut aussi le faire avec cette
-     méthode là à la place.
+    * La méthode avec papier d'aluminium de Jacques Pépin remplace la méthode
+      avec papier parchemin et pois de cuisson. On peut aussi le faire avec cette
+      méthode là à la place.
 5. Placer le moule à pâte sur une plaque à cuisson. Mettre la pâte au four et
    cuire pendant 30 minutes.
 6. Pendant la cuisson de la pâte, placer le bacon dans une assiette couverte de
@@ -62,9 +62,9 @@ Préparation:
    micro-ondes et cuire à pleine puissance jusqu'à ce que le bacon soit cuit
    mais pas trop sec, environs 3 à 4 minutes. Ensuite, couper le bacon en
    petites bouchées.
-   * Si des lardons sont utilisés, faire brunir les lardons à feu moyen-doux
-     dans une poêle et ensuite placer les lardons dans une assiette couverte de
-     papier absorbant.
+    * Si des lardons sont utilisés, faire brunir les lardons à feu moyen-doux
+      dans une poêle et ensuite placer les lardons dans une assiette couverte de
+      papier absorbant.
 7. Quand la pâte a fini de cuire, retirer la pâte du four et laisser reposer
    environs 5 minutes pour qu'elle ne soit pas trop chaude à manipuler. Changer
    la température du four à 350°F. Retirer le papier d'aluminium de la pâte et
