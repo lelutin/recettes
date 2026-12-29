@@ -11,17 +11,17 @@ tags:
 Donne 32 biscuits
 
 * dans un bol:
-  * 1.5 tasses (215g) farine tout usage
-  * 5 c. thé cannelle moulue
-  * 1 c. thé cardamome moulue
-  * 0.25 c. thé clous de girofle moulu
-  * 0.25 c. thé bicarbonate de soude
-  * 0.25 c. thé poudre à pâte
-  * 0.25 c. thé sel
+    * 1.5 tasses (215g) farine tout usage
+    * 5 c. thé cannelle moulue
+    * 1 c. thé cardamome moulue
+    * 0.25 c. thé clous de girofle moulu
+    * 0.25 c. thé bicarbonate de soude
+    * 0.25 c. thé poudre à pâte
+    * 0.25 c. thé sel
 * 0.75 tasse (170g) sucre turbinado
-  * très recommandé d'utiliser d'utiliser du sucre "turbinado" pour la texture
-  * sinon 0.75 tasse + 2 c. Table tassées de cassonade. pas besoin de moudre le
-    sucre avec la cassonade
+    * très recommandé d'utiliser d'utiliser du sucre "turbinado" pour la texture
+    * sinon 0.75 tasse + 2 c. Table tassées de cassonade. pas besoin de moudre le
+      sucre avec la cassonade
 * 8 c. Table beurre non-salé, coupé en morceaux d'1.25cm et réfrigéré
 * 1 gros oeuf
 
@@ -35,11 +35,11 @@ Donne 32 biscuits
 ## Outils
 
 * robot culinaire
-  * on peut mélanger la pâte dans un bol avec une spatule à la place mais c'est
-    plus long
+    * on peut mélanger la pâte dans un bol avec une spatule à la place mais c'est
+      plus long
 * 2x plaque à cuisson avec rebord
 * 2x plaque à cuisson sans rebord
-  * ou alors réutiliser les plaques avec rebord mais virées à l'envers
+    * ou alors réutiliser les plaques avec rebord mais virées à l'envers
 * règle propre
 * papier parchemin
 * crayon
@@ -75,14 +75,14 @@ Préparation:
    épaisseur uniforme. Placer la pâte avec les papiers parchemins dans une
    plaque à cuisson et mettre au frigo pendant 1.5 heures (ou au congélateur
    pendant 30 minutes).
-   * On peut aussi utiliser le rouleau à pâte pour pousser la pâte sans rouler,
-     pour obtenir la forme qu'on cherche
-   * Quand la pâte est roulée on peut l'envelopper de saran-wrap et la conserver
-     au frigo jusqu'à 5 jours.
-   * Si la pâte dépasse à certains endroits et qu'il en manque à d'autres on
-     peut couper l'excédent avec une corne et venir le placer aux endroits où il
-     en manque. Il faut s'assurer de presser les morceaux en place pour qu'ils
-     adhèrent au reste de la pâte.
+    * On peut aussi utiliser le rouleau à pâte pour pousser la pâte sans rouler,
+      pour obtenir la forme qu'on cherche
+    * Quand la pâte est roulée on peut l'envelopper de saran-wrap et la conserver
+      au frigo jusqu'à 5 jours.
+    * Si la pâte dépasse à certains endroits et qu'il en manque à d'autres on
+      peut couper l'excédent avec une corne et venir le placer aux endroits où il
+      en manque. Il faut s'assurer de presser les morceaux en place pour qu'ils
+      adhèrent au reste de la pâte.
 5. Placer une grille du four un trou au dessus du milieu et une autre grille un
    trou en dessous du milieu. Préchauffer le four à 300°F. Placer du papier
    parchemin dans deux plaques à cuisson sans rebord (ou s'il y a des rebords,
